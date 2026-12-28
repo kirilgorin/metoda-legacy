@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 80">
+  <!-- After Twin Peaks Red Room Floor Pattern by jruel: https://codepen.io/jruel/pen/YzKmzrL -->
+  <path d="M-90 85 0 15 90 85 180 15 270 85
+           M-90 5 0-65 90 5 180-65 270 5
+           M-90 165 0 95 90 165 180 95 270 165"
+        fill="none" stroke="#000" stroke-width="25"/>
+</svg>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru" class="dither-lab">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Песочница дизеринга · metoda</title>
+  <link rel="stylesheet" href="../../dist/styles/nunito.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../metteur-en-pages/photo-palette.js"></script>
+  <script defer src="dither.js"></script>
+  <script defer src="sandbox.js"></script>
+</head>
+<body>
+  <main>
+    <nav><a href="../">← В мастерскую</a> <a href="demo.html">Примеры дизеринга ↗</a></nav>
+    <h1>Песочница дизеринга</h1>
+    <p>Пробуй настройки на картинках сайта или на своём файле. Оригиналы не меняются.</p>
+    <div class="dither-controls">
+      <label>Изображение сайта
+        <select id="image-source">
+          <option value="sunflowers.png">Подсолнухи (фон главной)</option>
+          <option value="buttons/metoda-november-2026.png">Веб-кнопка metoda</option>
+          <option value="pedagogy-person-dithered.png">Фигура · Pedagogy</option>
+          <option value="essay-art-person-dithered.png">Фигура · Essay Art</option>
+          <option value="lomography-person-dithered.png">Фигура · Lomography</option>
+          <option value="flash-and-interactive-fiction-person-dithered.png">Фигура · Flash and interactive fiction</option>
+          <option value="star-eyed-indie-web-person-dithered.png">Фигура · Star-eyed indie web</option>
+          <option value="demo">Ростки (образец)</option>
+        </select>
+      </label>
+      <label>Или свой файл <input id="image-file" type="file" accept="image/png,image/jpeg,image/gif,image/webp,image/avif"></label>
+      <label>Алгоритм
+        <select id="effect">
+          <option value="bayer">Байер</option>
+          <option value="atkinson">Аткинсон</option>
+          <option value="floyd">Флойд — Стейнберг</option>
+          <option value="threshold">Порог</option>
+          <option value="noise">Шум</option>
+          <option value="mono">Монохром без зерна</option>
+        </select>
+      </label>
+      <label>Палитра
+        <select id="palette">
+          <option value="site">metoda (чернила + бумага)</option>
+          <option value="photo2">Два цвета из картинки</option>
+          <option value="custom">Свои цвета</option>
+        </select>
+      </label>
+      <label id="custom-palette" hidden>Тёмный / светлый <span><input id="dark" type="color" value="#29302a" aria-label="Тёмный цвет"> <input id="light" type="color" value="#f7f2e9" aria-label="Светлый цвет"></span></label>
+      <label>Зерно
+        <select id="grain"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>6</option><option>8</option></select>
+      </label>
+      <label>Матрица Байера
+        <select id="matrix"><option>2</option><option selected>4</option><option>8</option></select>
+      </label>
+    </div>
+    <div class="dither-actions"><button type="button" id="save-png" disabled>Скачать PNG</button><button type="button" id="export-settings" disabled>Экспорт настроек</button><p id="dither-status" role="status">Загружаю изображение…</p></div>
+    <div class="dither-preview">
+      <figure><figcaption>Оригинал</figcaption><img id="image-original" alt="Исходное изображение"></figure>
+      <figure><figcaption>Результат</figcaption><canvas id="image-result" aria-label="Результат дизеринга" hidden></canvas></figure>
+    </div>
+  </main>
+</body>
+</html>

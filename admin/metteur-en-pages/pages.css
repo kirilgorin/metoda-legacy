@@ -1,0 +1,329 @@
+* { box-sizing: border-box; }
+:root {
+  --ink: #ebe5ce; --paper: #2e3037; --canvas: #2e3037; --text: #ebe5ce; --unit: .5rem;
+  --page-margin: .5rem; --page-padding: .625rem;
+  /* Paint the base below the fixed Bayer layer, not on the body above it. */
+  background-color: var(--bg);
+}
+
+/* Brownfield/lab/bayer/demo.html. Bayer Dark uses bayer-ribo.svg, traced from Ribo Zone’s Bayer tiles:
+   https://ribo.zone/free/graphics/backgrounds
+   Other tiles use https://en.wikipedia.org/wiki/Ordered_dithering */
+/* background mode: which of the two colors the dots are */
+:root                    { --bg: var(--paper); --dots: var(--ink); }
+[data-bg="paper-dots"]   { --bg: var(--ink);   --dots: var(--paper); }
+
+/* frame density = which Bayer level tile is used */
+:root                 { --frame-tile: url(bayer-8.svg); }
+[data-frame="4"]      { --frame-tile: url(bayer-4.svg); }
+[data-frame="12"]     { --frame-tile: url(bayer-12.svg); }
+[data-frame="ribo"]   { --frame-tile: url(bayer-ribo.svg); }
+
+/* mat density = which Bayer level tile is used */
+:root                 { --mat-tile: url(bayer-4.svg); }
+[data-mat="4"]      { --mat-tile: url(bayer-4.svg); }
+[data-mat="12"]     { --mat-tile: url(bayer-12.svg); }
+[data-mat="ribo"]   { --mat-tile: url(bayer-ribo.svg); }
+
+[data-mat="8"] { --mat-tile: url(bayer-8.svg); }
+
+body {
+  margin: var(--page-margin);
+  padding: var(--page-padding);
+  color: var(--text);
+  font: 1rem/1.5 Nunito-Variable, sans-serif;
+}
+/* Ribo Zone and Transparent Textures: see backgrounds/SOURCE.md.
+   X2/Gingham have separate ink and paper masks that retain the original alpha. */
+body::before, body::after {
+  position: fixed; inset: 0; z-index: -1;
+  pointer-events: none;
+}
+html.bg-ribo:not(.no-masks) body::before {
+  content: "";
+  background: var(--dots);
+  mask: url(bayer-ribo.svg) 0 0 / 1rem 1rem repeat;
+}
+html:is(.bg-x2, .bg-gingham) body::before,
+html:is(.bg-x2, .bg-gingham) body::after {
+  content: "";
+  mask-repeat: repeat;
+}
+html:is(.bg-x2, .bg-gingham) body::before { background: var(--ink); }
+html:is(.bg-x2, .bg-gingham) body::after { background: var(--paper); }
+html.bg-x2 body::before { mask-image: url(backgrounds/x2-ink-mask.png); }
+html.bg-x2 body::after { mask-image: url(backgrounds/x2-paper-mask.png); }
+html.bg-gingham {
+  background-color: color-mix(in srgb, var(--paper) 75%, var(--ink));
+}
+html.bg-gingham[data-bg="paper-dots"] {
+  background-color: color-mix(in srgb, var(--ink) 75%, var(--paper));
+}
+html.bg-gingham body::before { mask-image: url(backgrounds/gingham-ink-mask.png); }
+html.bg-gingham body::after { mask-image: url(backgrounds/gingham-paper-mask.png); }
+html.bg-binarydark body::before {
+  content: "";
+  background: var(--dots);
+  mask: url(backgrounds/binarydark.png) repeat;
+}
+html.bg-shley-tree-1 { background-image: url(backgrounds/shley-tree-1.png); }
+
+/* Twin Peaks Red Room Floor Pattern by jruel, redrawn as a seamless SVG mask. */
+html.bg-twin-peaks { background-color: var(--paper); }
+html.bg-twin-peaks body::before {
+  content: "";
+  background: var(--ink);
+  mask: url(backgrounds/twin-peaks.svg) 0 0 / 11.25rem 5rem repeat;
+}
+
+/* Local wallpaper replaces only the page background, not the Bayer frame masks. */
+html.has-wallpaper {
+  background: var(--bg) var(--wallpaper-image, none) repeat;
+  background-size: var(--wallpaper-size, auto);
+}
+html.wallpaper-dithered { image-rendering: pixelated; }
+html.wallpaper-dithered body { image-rendering: auto; }
+/* Ring composition and plain preview from Brownfield/public/style.css */
+.framed {
+  --frame-w: var(--unit);
+  --ring-base: var(--paper);
+  --ring-dots: var(--ink);
+  position: relative;
+  border: var(--frame-w) solid transparent; /* room for the ring */
+  /* Keep the canvas inside the border and the two-color tile on the ring. */
+  background: linear-gradient(var(--canvas) 0 0) padding-box, var(--ring-base);
+}
+[data-frame-bg="paper-dots"] .framed:not(.mat),
+[data-mat-bg="paper-dots"] .mat {
+  --ring-base: var(--ink);
+  --ring-dots: var(--paper);
+}
+.framed::before {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--frame-w));
+  padding: var(--frame-w);
+  background: var(--ring-dots);
+  mask:
+    var(--frame-tile) 0 0 / auto repeat,
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: intersect, exclude, add;
+  pointer-events: none;
+}
+
+
+@supports not (mask-composite: intersect) {
+  .framed { background: var(--canvas); outline: .125rem solid var(--ink); outline-offset: -.125rem; }
+  .framed::before { content: none; }
+}
+
+/* PNG exports from Max Bittker's Broider: https://maxbittker.github.io/broider/
+   See borders/SOURCE.md. Use the original slices in the existing thin frame footprint. */
+:is(html, :where(.block-style))[data-thin-frame] .framed:not(.mat) {
+  background: var(--canvas) padding-box;
+  outline: none;
+}
+:is(html, :where(.block-style))[data-thin-frame]:not([data-thin-frame="construction"], [data-thin-frame="receipt"]) .framed:not(.mat) {
+  --frame-w: calc(2 * var(--unit));
+}
+:is(html, :where(.block-style))[data-thin-frame] :where(.framed:not(.mat))::before {
+  content: "";
+  padding: 0;
+  background: none;
+  mask: none;
+  border: var(--frame-w) solid transparent;
+  border-image: var(--thin-frame-image) var(--thin-frame-slice) / var(--thin-frame-width, var(--frame-w)) / 0 var(--thin-frame-repeat, round);
+  image-rendering: pixelated;
+}
+
+/* Receipt masks adapted from Temani Afif's CSS only Zig-Zag border:
+   https://codepen.io/t_afif/pen/eYxrmgx (MIT; borders/Receipt-LICENSE.md).
+   Cut only the top and bottom of the canvas-colored sheet. */
+@supports (mask-composite: intersect) {
+  :is(html, :where(.block-style))[data-thin-frame="receipt"] :where(.framed:not(.mat))::before,
+  .container.framed[data-thin-frame="receipt"]::before { content: none; }
+  html:not(.no-masks)[data-thin-frame="receipt"] .container.framed,
+  html:not(.no-masks) .block-style[data-thin-frame="receipt"] .container.framed,
+  html:not(.no-masks) .container.framed[data-thin-frame="receipt"] {
+    border-inline-width: 0;
+    background: var(--canvas);
+    mask:
+      var(--receipt-top-cut, conic-gradient(from 135deg at top, transparent, black 1deg 90deg, transparent 91deg))
+        50% / var(--receipt-step, 1rem) 100% repeat-x,
+      var(--receipt-bottom-cut, conic-gradient(from -45deg at bottom, transparent, black 1deg 90deg, transparent 91deg))
+        50% / var(--receipt-step, 1rem) 100% repeat-x;
+    mask-composite: intersect;
+  }
+}
+
+/* Under the inner decorative frame, continue the same mat tile and phase.
+   The inner canvas paints above it, leaving the pattern only in the ring
+   and in the art's transparent pixels, including the torn holes in Notepaper. */
+@supports (mask-composite: intersect) {
+  html.inner-frame:not(.no-masks)[data-thin-frame] .mat {
+    background: var(--ring-base);
+  }
+  html.inner-frame:not(.no-masks)[data-thin-frame] .mat::before {
+    mask: var(--mat-tile) 0 0 / auto repeat;
+  }
+}
+
+/* Construction pattern from Ribo Zone: https://ribo.zone/free/snippets/borders */
+:is(html, :where(.block-style))[data-thin-frame="construction"] :where(.framed:not(.mat))::before,
+.construction-border {
+  --construction-stripe: calc(1.5 * var(--construction-width));
+  --construction-image: repeating-linear-gradient(-45deg, gold 0 var(--construction-stripe), black var(--construction-stripe) calc(2 * var(--construction-stripe)));
+}
+:is(html, :where(.block-style))[data-thin-frame="construction"] :where(.framed:not(.mat))::before {
+  --construction-width: var(--frame-w);
+  --thin-frame-image: var(--construction-image);
+  box-shadow: inset 0 0 0 .0625rem black, 0 0 0 .0625rem black;
+}
+:is(html, :where(.block-style))[data-thin-frame="butterfly"] :where(.framed:not(.mat))::before {
+  --thin-frame-width: calc(var(--frame-w) * 11 / 13) var(--frame-w);
+}
+:is(html, :where(.block-style))[data-thin-frame="notepaper"] .framed:not(.mat) { isolation: isolate; }
+:is(html, :where(.block-style))[data-thin-frame="notepaper"] :where(.framed:not(.mat))::before {
+  --thin-frame-width: var(--frame-w) calc(var(--frame-w) * .55) var(--frame-w) calc(var(--frame-w) * .95);
+  z-index: -1;
+}
+
+/* The settings keep their canvas; the poem wrapper only positions the mat.
+   In particular it must not paint the unused space beside a narrow mat. */
+:is(html, :where(.block-style)).no-wrapper-frame .container.framed,
+html .settings.framed {
+  background: var(--canvas) padding-box;
+  outline: none;
+}
+html .page-layout > .poem.framed {
+  background: none;
+  outline: none;
+}
+:is(html, :where(.block-style)).no-wrapper-frame .container.framed::before,
+html :is(.settings, .poem).framed::before { content: none; }
+
+/* Wrapper geometry from https://ribo.zone/free/layouts/cyanobacteria/preview
+   Spacing between dotted frames follows Brownfield's adaptation. */
+.page-layout {
+  --wrapper-padding: clamp(.5rem, 2vw, 1.25rem);
+  --layout-max-width: 55rem;
+  max-width: var(--layout-max-width);
+  margin: 5vw auto .75rem;
+  display: grid;
+  gap: 1.25rem;
+}
+.container { padding: var(--wrapper-padding); }
+.poem {
+  --poem-inset: calc(var(--wrapper-padding) + var(--frame-w));
+  --mat-baseline: calc(4 * var(--unit));
+  --mat-limit: min(20vw, calc(var(--layout-max-width) / 5));
+  margin-inline: var(--poem-inset);
+}
+/* Unit reference: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries
+   Use the root's inline size instead of vw so a scrollbar cannot create horizontal overflow. */
+@supports (width: 1cqi) {
+  :root { container-type: inline-size; }
+  .poem {
+    --layout-gutter: max(calc(var(--page-margin) + var(--page-padding)),
+      calc((100cqi - var(--layout-max-width)) / 2));
+    --mat-limit: calc(var(--mat-baseline) + var(--poem-inset) + var(--frame-w) + var(--layout-gutter));
+  }
+}
+.page-layout > * { min-width: 0; }
+.mat {
+  /* Match the inline border delta with an equal outward shift on both sides. */
+  --frame-w: min(var(--mat-width, var(--mat-baseline)), var(--mat-limit));
+  --mat-outset: calc(var(--frame-w) - var(--mat-baseline));
+  inline-size: calc(100% + 2 * var(--mat-outset));
+  margin-inline: calc(-1 * var(--mat-outset));
+}
+.mat::before { --frame-tile: var(--mat-tile); }
+.mat-content {
+  margin: 0;
+  padding: calc(clamp(.75rem, 3vw, 2rem) - var(--frame-w));
+  font-size: 1.25rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+/* Reserve space for the Brownfield ring even when the inner frame is hidden. */
+html:not(.inner-frame) .mat-content {
+  background: var(--canvas);
+  outline: none;
+}
+html:not(.inner-frame) .mat-content::before { content: none; }
+/* Let Notepaper's filled slice draw the sheet itself in both places.
+   A rectangular canvas under the settings would cover its torn holes. */
+:is(html, :where(.block-style))[data-thin-frame="notepaper"] :is(.container.framed, .container .settings.framed),
+html.inner-frame[data-thin-frame="notepaper"] .mat-content.framed {
+  background: none;
+}
+
+@media (max-width: 30rem) {
+  :root { --unit: .25rem; }
+  .mat-content { font-size: 1.05rem; }
+}
+
+.page-credit { text-align: center; }
+.page-credit a { color: #000; }
+.page-credit img { vertical-align: middle; }
+
+
+/* Brownfield's no-masks preview, extended to all the new tile types.
+   Draw the one-pixel strokes inside the existing footprint. */
+html.no-masks:root {
+  background: var(--paper);
+  image-rendering: auto;
+}
+html.no-masks body,
+html.no-masks .page-credit a { color: var(--ink); }
+html.no-masks body::before,
+html.no-masks body::after,
+html.no-masks .framed::before { display: none; }
+html.no-masks:root :is(.container.framed, .settings.framed, .mat.framed, .mat-content.framed) {
+  background: var(--paper);
+  outline: var(--plain-frame, none);
+  outline-offset: -.0625rem;
+}
+html.no-masks .mat.framed,
+html.no-masks:not(.no-wrapper-frame) .container.framed:not(.no-wrapper-frame *),
+html.no-masks.inner-frame .mat-content.framed {
+  --plain-frame: .0625rem solid var(--ink);
+}
+html.no-masks .container .settings.framed,
+html.no-masks:not(.inner-frame) .mat-content.framed {
+  --plain-frame: none;
+}
+
+/* Start at full content width; adding a mat grows the surrounding ring
+   without shrinking the content or pushing it beyond the viewport. */
+.block-style {
+  --mat-baseline: 0rem;
+  --mat-limit: calc(var(--page-margin) + var(--page-padding));
+}
+@supports (width: 1cqi) {
+  .block-style {
+    --mat-limit: max(calc(var(--page-margin) + var(--page-padding)),
+      calc((100cqi - var(--layout-max-width)) / 2));
+  }
+}
+.block-style.has-mat > .mat {
+  --frame-w: min(var(--mat-width, 4 * var(--unit)), var(--mat-limit));
+}
+/* An optional mat surrounds the one frame on the content container. */
+html .block-style:not(.has-mat) > .mat.framed {
+  --frame-w: 0rem;
+  background: none;
+  outline: none;
+}
+.block-style:not(.has-mat) > .mat::before { content: none; }
+@supports (mask-composite: intersect) {
+  /* Continue the mat tile into transparent pixels of a decorative frame. */
+  html:not(.no-masks) .block-style.has-mat[data-thin-frame] > .mat {
+    background: var(--ring-base);
+  }
+  html:not(.no-masks) .block-style.has-mat[data-thin-frame] > .mat::before {
+    mask: var(--mat-tile) 0 0 / auto repeat;
+  }
+}
+.page-block .container { min-block-size: 4.5rem; }

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Metteur en pages · Настрой меня</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="photo-palette.js"></script>
+  <script defer src="../bayer-dither/dither.js"></script>
+  <script defer src="vendor/jszip.min.js"></script>
+  <script defer src="export-page.js"></script>
+  <script defer src="frame-corners.js"></script>
+  <script defer src="frame-tile.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="editor-page">
+<canvas id="wallpaper-preview" aria-hidden="true" hidden></canvas>
+<main class="page-layout editor-layout">
+<div class="editor-tape" id="editor-tape">
+<div id="active-page-block" class="block-style" data-thin-frame="receipt">
+  <div class="mat framed">
+    <div class="container framed">
+      <section class="settings framed" aria-labelledby="settings-title">
+        <h1 id="settings-title"><span class="settings-title-icon" aria-hidden="true"></span><span>Настрой меня</span></h1>
+        <fieldset class="thin-frame-settings">
+          <legend><h2>Рамка</h2></legend>
+          <select id="thin-frame-style" aria-label="Стиль рамки">
+            <option value="none">Без рамки</option>
+            <option value="bayer">Байер</option>
+            <option value="ditherish" data-slice="28">Ditherish</option>
+            <option value="kitten" data-slice="28">Kitten</option>
+            <option value="sally" data-slice="28">Sally</option>
+            <option value="quatrefoil" data-slice="28">Quatrefoil</option>
+            <option value="mmmmashooonka" data-slice="14">Mmmmashooonka</option>
+            <option value="imadeathing" data-slice="28">I Made a Thing</option>
+            <option value="riddleme" data-slice="28">Riddle Me</option>
+            <option value="heartbutt" data-slice="7" data-original-color>Heartbutt</option>
+            <option value="laundry-lint" data-slice="28">Laundry Lint</option>
+            <option value="rgb-weave" data-slice="28" data-original-color>RGB Weave</option>
+            <option value="another-window" data-slice="28">Another Window</option>
+            <option value="popup-in-popup-in-popup-mac" data-slice="28" data-original-color>Popup in Popup in Popup Mac</option>
+            <option value="maeplant" data-slice="28" data-original-color>Maeplant</option>
+            <option value="daeva" data-slice="28">Daeva</option>
+            <option value="bubble" data-slice="28">Bubble</option>
+            <option value="cube" data-slice="28">Cube</option>
+            <option value="papavoi" data-slice="28">Papavoi</option>
+            <option value="3d-button" data-slice="28">3D Button</option>
+            <option value="broider-14" data-slice="14">Broider 14</option>
+            <option value="sticky" data-slice="28">Sticky</option>
+            <option value="nick" data-slice="7">Nick</option>
+            <option value="broider-7" data-slice="7">Broider 7</option>
+            <option value="cake" data-slice="28" data-original-color>Cake</option>
+            <option value="miriam" data-slice="7">Miriam</option>
+            <option value="a-frame-inside-cube" data-slice="28">A Frame Inside Cube</option>
+            <option value="quote" data-slice="28">Quote</option>
+            <option value="scan-it" data-slice="28">Scan It</option>
+            <option value="barcode" data-slice="28">Barcode</option>
+            <option value="receipt" selected>Receipt</option>
+            <option value="broider-28-ii" data-slice="28">Broider 28 II</option>
+            <option value="frame" data-slice="28">Frame</option>
+            <option value="y89ohlkbhj" data-slice="28">Y89ohlkbhj</option>
+            <option value="i-like-people" data-slice="28">I Like People</option>
+            <option value="notebook" data-slice="28" data-original-color>Notebook</option>
+            <option value="stamp" data-slice="14">Stamp</option>
+            <option value="veronica-postage-stamp" data-slice="28" data-repeat="round">Veronica Postage Stamp</option>
+            <option value="ouroboros" data-slice="28">Ouroboros</option>
+            <option value="dezi" data-slice="28" data-original-color>Dezi</option>
+            <option value="journal" data-slice="14">Journal</option>
+            <option value="awawa" data-slice="14">Awawa</option>
+            <option value="35mm-film-sprockets" data-slice="28">35mm Film Sprockets</option>
+            <option value="filmreeltwo" data-slice="28">Film Reel Two</option>
+            <option value="goop" data-slice="28">Goop</option>
+            <option value="construction" data-slice="12" data-repeat="stretch" data-original-color>Construction</option>
+            <option value="butterfly" data-slice="11 13" data-repeat="round" data-original-color>Butterfly</option>
+            <option value="cowboy" data-slice="16" data-repeat="round" data-original-color>Cowboy</option>
+            <option value="notepaper" data-slice="20 11 20 19 fill" data-repeat="repeat round" data-original-color>Notepaper</option>
+          </select>
+          <small>Источники: <a href="https://maxbittker.github.io/broider/">Broider · Max Bittker</a>, <a href="https://ribo.zone/free/snippets/borders">Ribo Zone</a>, <a href="https://codepen.io/t_afif/pen/eYxrmgx">Receipt · Temani Afif</a></small>
+          <span id="thin-frame-status" role="status"></span>
+        </fieldset>
+
+        <div id="bayer-frame-settings" class="setting-groups" hidden>
+          <fieldset><legend>Фон рамок</legend>
+            <label><input type="radio" name="frameBg" value="ink-dots" checked> Точки чернилами на бумаге</label>
+            <label><input type="radio" name="frameBg" value="paper-dots"> Точки бумагой на чернилах</label>
+          </fieldset>
+
+          <fieldset><legend>Плотность рамки</legend>
+            <label><input type="radio" name="frame" value="ribo"> ~9&nbsp;%</label>
+            <label><input type="radio" name="frame" value="4"> 25&nbsp;%</label>
+            <label><input type="radio" name="frame" value="8" checked> 50&nbsp;%</label>
+            <label><input type="radio" name="frame" value="12"> 75&nbsp;%</label>
+          </fieldset>
+        </div>
+
+        <button type="button" id="mat-toggle" aria-expanded="false" aria-controls="mat-settings">Добавить паспарту</button>
+        <div id="mat-settings" class="setting-groups" hidden>
+          <fieldset><legend>Фон паспарту</legend>
+            <label><input type="radio" name="matBg" value="ink-dots" checked> Точки чернилами на бумаге</label>
+            <label><input type="radio" name="matBg" value="paper-dots"> Точки бумагой на чернилах</label>
+          </fieldset>
+
+          <fieldset><legend>Плотность паспарту</legend>
+            <label><input type="radio" name="mat" value="ribo"> ~9&nbsp;%</label>
+            <label><input type="radio" name="mat" value="4" checked> 25&nbsp;%</label>
+            <label><input type="radio" name="mat" value="8"> 50&nbsp;%</label>
+            <label><input type="radio" name="mat" value="12"> 75&nbsp;%</label>
+          </fieldset>
+
+          <fieldset class="mat-width-settings">
+            <legend>Ширина паспарту</legend>
+            <!-- Native number field, including fractional values: https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/input/number -->
+            <label>Ширина <input id="mat-width" type="number" min="0" step="any"
+              placeholder="Авто"> rem</label>
+          </fieldset>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+<div class="tape-seam" id="tape-seam">
+  <button type="button" class="tear-tape-button" data-tear="left" aria-label="Оторвать контейнер слева"><span aria-hidden="true"></span></button>
+  <button type="button" class="tear-tape-button" data-tear="right" aria-label="Оторвать контейнер справа"><span aria-hidden="true"></span></button>
+</div>
+<div class="container framed" data-thin-frame="receipt">
+  <section class="settings framed" aria-label="Общие настройки">
+    <h3 id="palette-title">Палитра страницы</h3>
+    <div class="palette" role="group" aria-labelledby="palette-title">
+      <label>ink <input name="ink" value="#ebe5ce" spellcheck="false" aria-label="ink HEX"></label>
+      <label>paper <input name="paper" value="#2e3037" spellcheck="false" aria-label="paper HEX"></label>
+      <label>canvas <input name="canvas" value="#2e3037" spellcheck="false" aria-label="canvas HEX"></label>
+      <label>text <input name="text" value="#ebe5ce" spellcheck="false" aria-label="text HEX"></label>
+    </div>
+    <!-- Radio groups from Brownfield/lab/bayer/demo.html, extended for the mat. -->
+    <fieldset class="background-settings"><legend>Фон страницы</legend>
+      <label>Плитка
+        <select id="background-tile">
+          <!-- Bayer Dark uses the existing SVG traced from Ribo Zone’s Bayer tiles:
+               https://ribo.zone/free/graphics/backgrounds -->
+          <option value="ribo">Bayer Dark</option>
+          <option value="x2">X2</option>
+          <option value="binarydark">Binary Dark</option>
+          <option value="gingham">Gingham</option>
+          <option value="shley-tree-1">Shley Tree 1</option>
+          <option value="twin-peaks">Twin Peaks: Red Room</option>
+          <option value="custom">Своё изображение</option>
+        </select>
+      </label>
+      <small>Источники: <a href="https://ribo.zone/free/graphics/backgrounds">Ribo Zone</a>,
+        <a href="https://www.transparenttextures.com/shley-tree-1.html">Shley Tree 1 · Derek Ramsey</a>,
+        <a href="https://codepen.io/jruel/pen/YzKmzrL">Twin Peaks · jruel</a></small>
+      <div class="background-colors" role="group" aria-label="Цвета фона">
+        <label><input type="radio" name="bg" value="ink-dots" checked> <span class="dot-label">Точки чернилами на бумаге</span><span class="tile-label">Подложка: бумага</span><span class="gingham-label">Подложка: больше paper</span></label>
+        <label><input type="radio" name="bg" value="paper-dots"> <span class="dot-label">Точки бумагой на чернилах</span><span class="tile-label">Подложка: чернила</span><span class="gingham-label">Подложка: больше ink</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="wallpaper-settings">
+      <legend>Обои страницы</legend>
+      <label for="wallpaper-file">Выбрать картинку</label>
+      <input type="file" id="wallpaper-file" accept="image/png,image/jpeg,image/webp,image/gif,image/avif" aria-describedby="wallpaper-status">
+      <button type="button" id="wallpaper-reset" hidden disabled>Удалить свои обои</button>
+      <span id="wallpaper-status" role="status"></span>
+      <div id="wallpaper-processing" hidden>
+        <label>Обработка обоев
+          <select id="wallpaper-dither" disabled>
+            <option value="off">Без обработки</option>
+            <option value="bayer">Байер</option>
+            <option value="atkinson">Аткинсон</option>
+            <option value="floyd">Флойд — Стейнберг</option>
+            <option value="threshold">Порог</option>
+            <option value="noise">Шум</option>
+            <option value="mono">Монохромизация</option>
+          </select>
+        </label>
+        <!-- Dither it! (https://ditherit.com/) is a UX reference for an image-derived palette; no code taken. -->
+        <label hidden>Палитра
+          <select id="wallpaper-palette" disabled>
+            <option value="duotone">ink + paper</option>
+            <option value="photo2" disabled hidden>2 цвета из фото</option>
+            <option value="photo">8 цветов из фото</option>
+            <option value="photo4">4 цвета из фото</option>
+            <option value="rgb8">RGB · 8 цветов</option>
+          </select>
+        </label>
+        <label hidden>Зерно
+          <select id="wallpaper-grain" disabled>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="4">4</option>
+          </select>
+        </label>
+      </div>
+      <span id="wallpaper-dither-status" role="status"></span>
+    </fieldset>
+
+    <button type="button" id="no-masks-toggle" aria-pressed="false">
+      <span>Сделать безтекстурный дизайн</span>
+      <span>Вернуть текстуры</span>
+    </button>
+    <button type="button" id="export-settings" class="construction-border" aria-controls="export-form" aria-expanded="false"><strong>Экспортировать .html</strong></button>
+    <form id="export-form" hidden novalidate>
+      <label for="export-name">Имя HTML-файла</label>
+      <input id="export-name" name="page-name" value="murchat" maxlength="68" autocomplete="off" spellcheck="false" aria-describedby="settings-status">
+      <button type="submit" id="export-submit" class="construction-border"><strong>Скачать ZIP</strong></button>
+      <button type="button" id="export-cancel">Отмена</button>
+      <p class="export-note"><em>Распакуй его в <code>dist/pages/</code></em></p>
+    </form>
+    <span id="settings-status" role="status"></span>
+  </section>
+  <article id="page-content" aria-label="Авторы">
+    <p class="page-credit"><em>Сделали Dotty ♡ и Кирилл — для <a href="https://metoda.neocities.org/"><img src="../../dist/media/buttons/metoda-november-2026.png" data-site-asset="media/buttons/metoda-november-2026.png" data-dither="mono" data-palette="ink-paper" alt="metoda.neocities.org" width="88" height="31"></a><br><span lang="en">I think <a href="https://melonking.net/frames/pixelsea">Pixel Sea</a> rubbed off on me before I realized it. — Kirill</span></em></p>
+  </article>
+</div>
+</div>
+</main>
+</body>
+</html>

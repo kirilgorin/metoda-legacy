@@ -1,0 +1,30 @@
+/* Dither: dither.js locks the image size (width/height = original),
+   this only keeps it fluid and the grain crisp */
+img[data-dither] {
+  max-width: 100%;
+  height: auto;          /* proportions come from the width/height attributes */
+  cursor: pointer;
+}
+img.is-dithered {
+  image-rendering: pixelated;  /* upscale the grain (scale, retina) without blur */
+}
+.dither-lab { --ink: #29302a; --paper: #f7f2e9; }
+.dither-lab body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.5 Nunito-Variable, sans-serif; }
+.dither-lab main { max-inline-size: 80rem; margin-inline: auto; padding: clamp(1rem, 3vw, 2.5rem); }
+.dither-lab nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.dither-lab a { color: inherit; }
+.dither-controls, .dither-preview { display: grid; gap: .8rem; }
+.dither-controls { grid-template-columns: repeat(auto-fit,minmax(min(100%,14rem),1fr)); }
+.dither-preview { grid-template-columns: repeat(auto-fit,minmax(min(100%,22rem),1fr)); }
+.dither-controls label { display: grid; gap: .25rem; }
+.dither-controls label[hidden], .dither-preview canvas[hidden] { display: none; }
+.dither-lab select, .dither-lab button { font: inherit; color: inherit; background: var(--paper); padding: .3rem .5rem; border: .0625rem solid var(--ink); }
+.dither-lab select, .dither-lab input { min-inline-size: 0; }
+.dither-lab button:enabled { cursor: pointer; }
+.dither-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-block: 1rem; }
+.dither-actions p { margin: 0; }
+.dither-preview figure { margin: 0; border: .0625rem solid; padding: .7rem; }
+.dither-preview figcaption { margin-block-end: .4rem; }
+.dither-preview img, .dither-preview canvas { display: block; max-inline-size: 100%; block-size: auto; }
+.dither-preview canvas { image-rendering: pixelated; }
+.dither-lab #image-original { cursor: default; }

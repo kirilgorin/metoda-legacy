@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<!-- Demo page for dither.js: one photo, different effects and palettes. Sources: SOURCE.md -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Стенд дизера</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { max-width: 50rem; margin: 0 auto; padding: 2rem 1rem; background: #fbf9f4; color: #2a2a2a; font-family: Georgia, serif; }
+    figure { margin: 2.5rem 0; }
+    figcaption { color: #666; font-size: .9rem; }
+    .образцы span { display: inline-block; width: .9em; height: .9em; vertical-align: -.1em; border: 1px solid #0002; }
+  </style>
+</head>
+<body>
+  <h1>Стенд дизера</h1>
+  <p>Клик по картинке — дизер ↔ оригинал. Файл один: <code>sprouts.jpg</code>.</p>
+
+  <figure>
+    <img src="sprouts.jpg" alt="Ростки в контейнере на ладони у окна"
+         data-dither="bayer" data-palette="ink-paper" data-scale="2">
+    <figcaption>Байер 4×4, <code>ink-paper</code>, зерно 2 · <a href="sprouts.jpg" download>оригинал</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="sprouts.jpg" alt="Ростки в контейнере на ладони у окна"
+         data-dither="bayer" data-matrix="8" data-palette="matyushin-ii-11" data-scale="2">
+    <figcaption class="образцы">Байер 8×8, <code>matyushin-ii-11</code> — тетрадь II, стр. 11:
+      <span style="background:#a6c2ae"></span> среда
+      <span style="background:#d2e1a2"></span> сцепление
+      <span style="background:#f7dfdd"></span> основа</figcaption>
+  </figure>
+
+  <figure>
+    <img src="sprouts.jpg" alt="Ростки в контейнере на ладони у окна"
+         data-dither="bayer" data-matrix="8" data-palette="matyushin-ii-11-deep" data-scale="2">
+    <figcaption class="образцы">Байер 8×8, <code>matyushin-ii-11-deep</code> — то же + тёмный текст для глубины:
+      <span style="background:#a6c2ae"></span> среда
+      <span style="background:#d2e1a2"></span> сцепление
+      <span style="background:#f7dfdd"></span> основа
+      <span style="background:#3a2c1c"></span> текст</figcaption>
+  </figure>
+
+  <figure>
+    <img src="sprouts.jpg" alt="Ростки в контейнере на ладони у окна"
+         data-dither="atkinson" data-palette="matyushin-ii-11" data-scale="2">
+    <figcaption class="образцы">Аткинсон, <code>matyushin-ii-11</code>:
+      <span style="background:#a6c2ae"></span> среда
+      <span style="background:#d2e1a2"></span> сцепление
+      <span style="background:#f7dfdd"></span> основа</figcaption>
+  </figure>
+
+  <figure>
+    <img src="sprouts.jpg" alt="Ростки в контейнере на ладони у окна"
+         data-dither="bayer" data-matrix="8" data-palette="matyushin-iv-28-1-deep" data-scale="2">
+    <figcaption class="образцы">Байер 8×8, <code>matyushin-iv-28-1-deep</code> — тетрадь IV, стр. 28, № 1 + тёмный текст:
+      <span style="background:#a9afb4"></span> среда
+      <span style="background:#ffd28d"></span> основа
+      <span style="background:#b1c3c9"></span> голубое сцепление
+      <span style="background:#3a2c1c"></span> текст</figcaption>
+  </figure>
+
+  <figure>
+    <img src="sprouts.jpg" alt="Ростки в контейнере на ладони у окна"
+         data-dither="floyd" data-palette="matyushin-iv-30-3-light" data-scale="2">
+    <figcaption class="образцы">Флойд — Стейнберг, <code>matyushin-iv-30-3-light</code> — тетрадь IV, стр. 30, № 3 + светлая основа:
+      <span style="background:#75aa9c"></span> среда
+      <span style="background:#784333"></span> основа
+      <span style="background:#f16f2a"></span> оранжевое сцепление
+      <span style="background:#f7dfdd"></span> светлая основа</figcaption>
+  </figure>
+
+  <figure>
+    <img src="sprouts.jpg" alt="Ростки в контейнере на ладони у окна"
+         data-dither="bayer" data-matrix="8" data-palette="matyushin-ii-10" data-scale="2">
+    <figcaption class="образцы">Байер 8×8, <code>matyushin-ii-10</code> — тетрадь II, стр. 10:
+      <span style="background:#93c1cc"></span> среда
+      <span style="background:#bfd9f0"></span> сцепление
+      <span style="background:#f1bb85"></span> основа</figcaption>
+  </figure>
+
+  <figure>
+    <img src="sprouts.jpg" alt="Ростки в контейнере на ладони у окна"
+         data-dither="noise" data-palette="black-white" data-scale="2">
+    <figcaption>Случайный порог («белый шум»), <code>black-white</code>, зерно 2</figcaption>
+  </figure>
+
+  <script src="dither.js"></script>
+</body>
+</html>

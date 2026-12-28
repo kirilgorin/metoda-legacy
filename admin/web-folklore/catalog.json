@@ -1,0 +1,3130 @@
+{
+  "version": 1,
+  "tagGroups": {
+    "Web": [
+      "web1",
+      "web2",
+      "yesterweb",
+      "smallweb"
+    ],
+    "Net": [
+      "runet",
+      "novosibirsknet",
+      "mypeoplenet",
+      "mynet"
+    ]
+  },
+  "otherCollections": [
+    "utkin.gif",
+    "knopka.gif",
+    "award.gif",
+    "flashkeno.gif",
+    "gakvubut.gif",
+    "gob.gif"
+  ],
+  "items": [
+    {
+      "file": "the-return-of-obra-dinn-lego.png",
+      "name": "the-return-of-obra-dinn-lego",
+      "source": "",
+      "annotation": "",
+      "target": "https://obradinn.com/",
+      "tags": [],
+      "year": null,
+      "status": "1footer",
+      "width": 919,
+      "height": 505
+    },
+    {
+      "file": "brain-tabs.jpeg",
+      "name": "brain-tabs",
+      "source": "",
+      "annotation": "",
+      "target": "https://ru.pinterest.com/kirilgorin/neurodiversity/",
+      "tags": [],
+      "year": null,
+      "status": "1footer",
+      "width": 735,
+      "height": 883
+    },
+    {
+      "file": "metoda-november-2026.png",
+      "name": "metoda-november-2026",
+      "source": "",
+      "annotation": "Со скачиваением",
+      "target": "https://metoda.neocities.org/media/buttons/metoda-november-2026.png",
+      "tags": [],
+      "year": null,
+      "status": "1footer",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "drawdoro.png",
+      "name": "drawdoro",
+      "source": "",
+      "annotation": "топ1/3 из трех топов (разным адресатам)",
+      "target": "https://drawdoro.com/",
+      "tags": [
+        "mynet"
+      ],
+      "year": null,
+      "status": "1footer",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "5LL-dog.jpeg",
+      "name": "5LL-dog",
+      "source": "https://ru.pinterest.com/pin/543176405051547692/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20100108094803/http://www.5lovelanguages.com/assessments/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 576,
+      "height": 360
+    },
+    {
+      "file": "i-love-you.gif",
+      "name": "i-love-you",
+      "source": "",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20091027184346/http://www.geocities.com/bigtiny99/1400.html",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 281,
+      "height": 60
+    },
+    {
+      "file": "5LL-book-and-shoes.jpg",
+      "name": "5LL-book-and-shoes",
+      "source": "https://web.archive.org/web/20100108162855/http://www.5lovelanguages.com/blog",
+      "annotation": "https://web.archive.org/web/20100108094803/http://www.5lovelanguages.com/assessments/",
+      "target": "https://web.archive.org/web/20100108094803/http://www.5lovelanguages.com/assessments/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 128,
+      "height": 183
+    },
+    {
+      "file": "5LL-quiz.jpg",
+      "name": "5LL-quiz",
+      "source": "https://web.archive.org/web/20100103052517/http://www.5lovelanguages.com/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20100108094803/http://www.5lovelanguages.com/assessments/",
+      "tags": [],
+      "year": null,
+      "status": "1footer",
+      "width": 985,
+      "height": 313
+    },
+    {
+      "file": "5-love-languages.webp",
+      "name": "5-love-languages",
+      "source": "https://5lovelanguages.com/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20100108094803/http://www.5lovelanguages.com/assessments/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "file": "Dialectical Behaviour Therapy creator Marsha Linehan is my hero_ #DBT#There is life beyond suffering; through DBT we can learn to thrive in this life#BPD.jpeg",
+      "name": "Dialectical Behaviour Therapy creator Marsha Linehan is my hero_ #DBT#There is life beyond suffering; through DBT we can learn to thrive in this life#BPD",
+      "source": "",
+      "annotation": "",
+      "target": "https://ru.pinterest.com/pin/311663236685481631/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 640,
+      "height": 627
+    },
+    {
+      "file": "family.gif",
+      "name": "family",
+      "source": "",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20091027115635/http://hk.geocities.com/po23_99/motion/head.gif",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 236,
+      "height": 259
+    },
+    {
+      "file": "rss.jpg",
+      "name": "rss",
+      "source": "",
+      "annotation": "",
+      "target": "https://www.flickr.com/photos/90309235@N00/3989939286",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 1725,
+      "height": 1854
+    },
+    {
+      "file": "under-construction-lego.png",
+      "name": "under-construction-lego",
+      "source": "",
+      "annotation": "",
+      "target": "https://www.flickr.com/photos/65919269@N00/339597601",
+      "tags": [
+        "smallweb",
+        "mynet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 1802,
+      "height": 873
+    },
+    {
+      "file": "hand.cur",
+      "name": "hand",
+      "source": "https://www.cursor.cc/?action=icon&file_id=269294",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "click-here-to-find.gif",
+      "name": "click-here-to-find",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 97,
+      "height": 76
+    },
+    {
+      "file": "feelingmachinebutton.gif",
+      "name": "feelingmachinebutton",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "mindkiller.gif",
+      "name": "mindkiller",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "wiktionary.png",
+      "name": "wiktionary",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "under-construction-lego.jpg",
+      "name": "under-construction-lego",
+      "source": "https://www.flickr.com/photos/65919269@N00/339597601",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 801,
+      "height": 601
+    },
+    {
+      "file": "under-construction-heels.gif",
+      "name": "under-construction-heels",
+      "source": "https://blob.gifcities.org/gifcities/RT7DB2F2VKBKFISRBAATPSH2I52QJLFY.gif",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 200,
+      "height": 100
+    },
+    {
+      "file": "under-construction.gif",
+      "name": "under-construction",
+      "source": "https://web.archive.org/web/20091027063725/http://geocities.com/Lazarus401/FutProj.html",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 959,
+      "height": 719
+    },
+    {
+      "file": "under-construction-simpsons.jpg",
+      "name": "under-construction-simpsons",
+      "source": "https://www.flickr.com/photos/14829735@N00/2101058680",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 435,
+      "height": 356
+    },
+    {
+      "file": "openverse.gif",
+      "name": "openverse",
+      "source": "https://web.archive.org/web/20000510053049/http://www.openverse.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 330,
+      "height": 90
+    },
+    {
+      "file": "semicolon-question.jpg",
+      "name": "semicolon-question",
+      "source": "https://www.flickr.com/photos/23456733@N06/2279259100/in/photolist-4tpNjG-4SPXhU-2iKsYee-9nzYmq-8SJSfq-2kHvAFv-8HM2hu-2q6RG7g-2shZdSr-2q6XySf-2q6WoH7-2q6Xz1G-5kVpw-wrfMCm-2q6RHoz-2q6XyFP-2q6YxaN-2q6YxZJ-x6mNKV-2q6Xzs8-2q6Y6ut-2q6XyUE-RUnRpj-2q6Yxas-8wN5yn-2q6Woyj-2q6XzGm-2p11se9-2q6Y7uu-9itWXf-2q6Y1Z1-2qmPRaF-2q6Y7PC-2q6Y32B-2q6Wpcy-2q6WoTY-2q6Y78C-2q6XvDG-2q6RC9G-2q6YyAo-2q6WjdF-2q6Ype2-2q6XzGg-2q6XTSF-2q6Yyt9-2q6YtS5-2q6RHAo-2q6XuwS-2q6Y7k6-2q6Xr4u",
+      "annotation": "",
+      "target": "https://projectsemicolon.com/",
+      "tags": [],
+      "year": null,
+      "status": "1footer",
+      "width": 500,
+      "height": 150
+    },
+    {
+      "file": "2345403415_eeb41271d1_o.jpg",
+      "name": "2345403415_eeb41271d1_o",
+      "source": "https://www.flickr.com/photos/xueexueg/2345403415/in/photolist-2stB68u-Wg4UwY-2stB67s-2stBikM-2stAs7y-2roEqPb-2stCtib-2stvwAE-2stBim3-2stB6ai-2stB69B-2stvwyf-2stB67x-2stBije-2stAs6w-2stB4PY-2stCs1G-2stvvjr-2stAqMK-2stB4Ph-2roEkMw-2roEqPM-2roDdNr-29Jm5B6-fF7kXn-4zfNHV-cCetsG-7DJFV-2rq936w-2nFsSqL-AT7AqE-4XSJxC-7FmAXz-7BeKHJ-24VUCTk-7XX1te-2nrzBnA-RvNLvC-inrBeQ-6PjGGV-Nrx5df-2iLEish-8zKYNp-2q6RFVz-8vzFDx-2q6Xi6W-2q6WnsB-2jobPCy-ZQRkax-L84oJn",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 2816,
+      "height": 2112
+    },
+    {
+      "file": "5956425.jpg",
+      "name": "5956425",
+      "source": "",
+      "annotation": "Веб-архив",
+      "target": "https://projectsemicolon.com/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "a570d3ff5bb4ce0921df677f20bb7e2c.jpg",
+      "name": "a570d3ff5bb4ce0921df677f20bb7e2c",
+      "source": "",
+      "annotation": "Pinterest\n",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "file": "todo-safety-pin.png",
+      "name": "todo-safety-pin",
+      "source": "https://www.europeana.eu/en/item/9200579/btqtcz7q",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 2648,
+      "height": 1318
+    },
+    {
+      "file": "Screenshot 2026-12-18 at 15.15.43.png",
+      "name": "Screenshot 2026-12-18 at 15.15.43",
+      "source": "",
+      "annotation": "",
+      "target": "https://kaomojikan.com/en/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 2128,
+      "height": 360
+    },
+    {
+      "file": "Screenshot 2026-12-18 at 15.13.22.png",
+      "name": "Screenshot 2026-12-18 at 15.13.22",
+      "source": "https://www.metmuseum.org/ru/art/collection/search?q=safety+pin",
+      "annotation": "",
+      "target": "https://kaomojikan.com/en/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 3178,
+      "height": 1726
+    },
+    {
+      "file": "semicolon-project.png",
+      "name": "semicolon-project",
+      "source": "https://web.archive.org/web/20150710235555im_/http://www.projectsemicolon.com/uploads/2/2/6/4/22646728/1405992688.png",
+      "annotation": "",
+      "target": "https://projectsemicolon.com/media-portal",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 250,
+      "height": 57
+    },
+    {
+      "file": "Screenshot 2026-12-18 at 14.47.07.png",
+      "name": "Screenshot 2026-12-18 at 14.47.07",
+      "source": "https://files.eric.ed.gov/fulltext/ED404618.pdf?utm_source=chatgpt.com#page=134",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 868,
+      "height": 616
+    },
+    {
+      "file": "autism!.gif",
+      "name": "autism!",
+      "source": "https://blinkie.world/white?utm_source=chatgpt.com",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 150,
+      "height": 20
+    },
+    {
+      "file": "autism-pride-stamp.png",
+      "name": "Autism Pride",
+      "source": "https://cades-corner.neocities.org/about",
+      "annotation": "Веб-стамп из подборки Cade’s Corner.",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 99,
+      "height": 56
+    },
+    {
+      "file": "autistic-as-fxxk.gif",
+      "name": "Autistic As Fxxk",
+      "source": "https://www.autisticasfxxk.com/links/",
+      "annotation": "Кнопка авторского сайта Рэйчел Тан.",
+      "target": "https://www.autisticasfxxk.com/",
+      "tags": [],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "nd.gif",
+      "name": "I’m neurodivergent!",
+      "source": "https://magneticdogz.neocities.org/about",
+      "annotation": "Анимированный blinkie из Magnet Corner.",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 150,
+      "height": 20
+    },
+    {
+      "file": "neurodiversity-infinity.png",
+      "name": "Neurodiversity Infinity",
+      "source": "https://commons.wikimedia.org/wiki/File:Neurodiversity_Symbol.svg",
+      "annotation": "Символ MissLunaRose12, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Адаптация: символ уменьшен и помещён на прозрачное полотно 88×31, без надписи. Адаптация распространяется на тех же условиях.",
+      "target": "https://commons.wikimedia.org/wiki/File:Neurodiversity_Symbol.svg",
+      "tags": [],
+      "year": 2020,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "acceptancenow.jpeg",
+      "name": "acceptancenow",
+      "source": "https://koshka.neocities.org",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "Autistic.jpeg",
+      "name": "Autistic",
+      "source": "https://koshka.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "adhd.png",
+      "name": "adhd",
+      "source": "https://goldstargloww.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 30,
+      "height": 20
+    },
+    {
+      "file": "autism (1).gif",
+      "name": "autism (1)",
+      "source": "https://ctrlaltdeletebones.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 150,
+      "height": 20
+    },
+    {
+      "file": "help_resize.png",
+      "name": "help_resize",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 97,
+      "height": 57
+    },
+    {
+      "file": "ilovetoeatstamps.gif",
+      "name": "ilovetoeatstamps",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 99,
+      "height": 56
+    },
+    {
+      "file": "fullofstamps.jpg",
+      "name": "fullofstamps",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 99,
+      "height": 56
+    },
+    {
+      "file": "adhdswag.gif",
+      "name": "adhdswag",
+      "source": "https://zappu.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 150,
+      "height": 20
+    },
+    {
+      "file": "coke.gif",
+      "name": "coke",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "buy_some_film.jpg",
+      "name": "buy_some_film",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "bestviewedfrommothership.gif",
+      "name": "bestviewedfrommothership",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "madewithlove.png",
+      "name": "madewithlove",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 91,
+      "height": 33
+    },
+    {
+      "file": "affection.gif",
+      "name": "affection",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 32
+    },
+    {
+      "file": "mouse.gif",
+      "name": "mouse",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "viewed-w-eyes.gif",
+      "name": "viewed-w-eyes",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "rss.png",
+      "name": "rss",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "pinterest.png",
+      "name": "pinterest",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 87,
+      "height": 30
+    },
+    {
+      "file": "fueled-by-coffee.gif",
+      "name": "fueled-by-coffee",
+      "source": "https://not-quaden-network.neocities.org/buttons",
+      "annotation": "",
+      "target": "https://brewsell.com/",
+      "tags": [],
+      "year": null,
+      "status": "1footer",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "1663352614976.png",
+      "name": "1663352614976",
+      "source": "https://magentastar.neocities.org/homepage",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 99,
+      "height": 56
+    },
+    {
+      "file": "autism.gif",
+      "name": "autism",
+      "source": "https://transbro.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "2B23IKMG3MOGLDEHYXTZHMU5OMOG3WD6.gif",
+      "name": "2B23IKMG3MOGLDEHYXTZHMU5OMOG3WD6",
+      "source": "https://flesshworld.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 100,
+      "height": 131
+    },
+    {
+      "file": "2020SUCKS.png",
+      "name": "2020SUCKS",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "tumblr_5dcccda1ecb2a1002d2da1e23a66b770_01147a6d_100.webp",
+      "name": "tumblr_5dcccda1ecb2a1002d2da1e23a66b770_01147a6d_100",
+      "source": "https://krystalspalace.neocities.org/Main",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "drp88x31.gif",
+      "name": "drp88x31",
+      "source": "https://krystalspalace.neocities.org/Main",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "deaddovebutton.gif",
+      "name": "deaddovebutton",
+      "source": "https://ultra-tetra.neocities.org/mainmenu",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "apocalypse button.gif",
+      "name": "apocalypse button",
+      "source": "https://ultra-tetra.neocities.org/mainmenu",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "killsfascists.jpg",
+      "name": "killsfascists",
+      "source": "",
+      "annotation": "",
+      "target": "https://ultra-tetra.neocities.org/mainmenu",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "wiby.org.gif",
+      "name": "wiby.org",
+      "source": "",
+      "annotation": "",
+      "target": "https://wiby.me/about/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "pixel_area.webp",
+      "name": "pixel_area",
+      "source": "https://joelchrono.xyz/blog/webrings-and-the-small-web/",
+      "annotation": "",
+      "target": "https://pxlarea.com/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "rss.gif",
+      "name": "rss",
+      "source": "https://joelchrono.xyz/blog/webrings-and-the-small-web/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "collage.jpeg",
+      "name": "collage",
+      "source": "https://berbardo.com/index_en",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "file": "latest.jpeg",
+      "name": "latest",
+      "source": "https://7vtia.wedjat.city/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 400,
+      "height": 397
+    },
+    {
+      "file": "rice.gif",
+      "name": "rice",
+      "source": "https://tagasa.ing/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 210,
+      "height": 90
+    },
+    {
+      "file": "4.gif",
+      "name": "4",
+      "source": "https://www.imood.com/users/kirilgorin",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 15,
+      "height": 15
+    },
+    {
+      "file": "neocities.png",
+      "name": "neocities",
+      "source": "https://milk-tea.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "bookmark.png",
+      "name": "bookmark",
+      "source": "https://milk-tea.neocities.org/",
+      "annotation": "Вот бы сделать анкету входящих на сайт",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "gob.gif",
+      "name": "gob",
+      "source": "https://gob.nekoweb.org/about/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "35jack.gif",
+      "name": "35jack",
+      "source": "https://brooklynights.nekoweb.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "gakvubut.gif",
+      "name": "gakvubut",
+      "source": "https://brooklynights.nekoweb.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "aipositive.gif",
+      "name": "aipositive",
+      "source": "https://brooklynights.nekoweb.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "pico8.gif",
+      "name": "pico8",
+      "source": "https://brooklynights.nekoweb.org/",
+      "annotation": "",
+      "target": "https://www.lexaloffle.com/pico-8.php",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "68747470733a2f2f6b616769666565646261636b2e6f72672f6173736574732f66696c65732f323032352d31312d32372f313736343235313032372d3335323531312d38387833312d342e676966.gif",
+      "name": "68747470733a2f2f6b616769666565646261636b2e6f72672f6173736574732f66696c65732f323032352d31312d32372f313736343235313032372d3335323531312d38387833312d342e676966",
+      "source": "",
+      "annotation": "",
+      "target": "https://kagi.com/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "sw.png",
+      "name": "sw",
+      "source": "https://kagi.com/smallweb/?url=https%3A%2F%2Fwww.simplykyra.com%2Fupdates%2Fsimply-customize-it-1-6-0%2F",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "народ.gif",
+      "name": "народ",
+      "source": "",
+      "annotation": "",
+      "target": "https://forum.narod.ws/viewtopic.php?p=7&hilit=web+button#p7",
+      "tags": [
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "poweredbyautism.png",
+      "name": "poweredbyautism",
+      "source": "https://pizzacatdelights.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "CC-BY-SA.png",
+      "name": "CC-BY-SA",
+      "source": "https://creativecommons.org/",
+      "annotation": "",
+      "target": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "tags": [],
+      "year": null,
+      "status": "1footer",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "brainmade.org.png",
+      "name": "brainmade.org",
+      "source": "https://brainmade.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "bridge",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "tumblr_66ec1850418c67a97b5121e3d5a31230_94737cdf_250.webp",
+      "name": "tumblr_66ec1850418c67a97b5121e3d5a31230_94737cdf_250",
+      "source": "https://magicgnome.site/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 150,
+      "height": 20
+    },
+    {
+      "file": "stamp.gif",
+      "name": "stamp",
+      "source": "",
+      "annotation": "",
+      "target": "http://mychatik.ru/registration_form.php",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 124,
+      "height": 95
+    },
+    {
+      "file": null,
+      "id": "848e5de31e914b8d8a8274d4b18589f3",
+      "name": "мили",
+      "source": "",
+      "annotation": "Милейший текст",
+      "target": "https://www.nofollow.ru/detail131236.htm",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": null,
+      "height": null
+    },
+    {
+      "file": null,
+      "id": "0d3d34f94c3842fcb2dbaeedb52217e7",
+      "name": "my-nickname",
+      "source": "",
+      "annotation": "",
+      "target": "https://mynickname.com/id1849079",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": null,
+      "height": null
+    },
+    {
+      "file": null,
+      "id": "85643166d0bd4702a2a71fb8d2d1e31e",
+      "name": "ladt-page",
+      "source": "",
+      "annotation": "",
+      "target": "http://mychatik.ru/last/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": null,
+      "height": null
+    },
+    {
+      "file": "bobik2.gif",
+      "name": "bobik2",
+      "source": "https://lllkstlll.neocities.org/works/apokrif#top",
+      "annotation": "",
+      "target": "https://lllkstlll.neocities.org/articles",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 128,
+      "height": 160
+    },
+    {
+      "file": "telegram-2.gif",
+      "name": "telegram-2",
+      "source": "https://expert5.mywire.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "дуду2.gif",
+      "name": "дуду2",
+      "source": "https://expert5.mywire.org/",
+      "annotation": "",
+      "target": "https://dudu2.ru/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "auth.gif",
+      "name": "auth",
+      "source": "https://auth.cloudlull.fyi/#rng",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "authsrng.gif",
+      "name": "authsrng",
+      "source": "https://auth.cloudlull.fyi/#rng",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "file": "top25.jpg",
+      "name": "top25",
+      "source": "https://asyasocute.online/music",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 1280,
+      "height": 952
+    },
+    {
+      "file": "cesarean.png",
+      "name": "cesarean",
+      "source": "https://glutesha.ru/",
+      "annotation": "",
+      "target": "https://cesa.rs/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "benis.gif",
+      "name": "benis",
+      "source": "https://glutesha.ru/",
+      "annotation": "",
+      "target": "https://akarpov.ru/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "any-browser-ru.png",
+      "name": "any-browser-ru",
+      "source": "https://tei.pet/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "kagi.gif",
+      "name": "kagi",
+      "source": "https://keetsta.me/",
+      "annotation": "",
+      "target": "https://kagi.com/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "html.gif",
+      "name": "html",
+      "source": "https://milkcool.ru/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "truth.png",
+      "name": "truth",
+      "source": "https://milkcool.ru/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "chrome.png",
+      "name": "chrome",
+      "source": "https://milkcool.ru/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "lumi-garden-2x.webp",
+      "name": "lumi-garden-2x",
+      "source": "https://www.lunarion31.dev/#work",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 176,
+      "height": 62
+    },
+    {
+      "file": "gojo.png",
+      "name": "gojo",
+      "source": "https://www.gojo.one/abt",
+      "annotation": "interweb",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 2001,
+      "height": 2001
+    },
+    {
+      "file": "radiohead.png",
+      "name": "radiohead",
+      "source": "https://ninefid.uk.to/",
+      "annotation": "",
+      "target": "https://www.radiohead.com/library/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "roly-saynotoweb3.gif",
+      "name": "roly-saynotoweb3",
+      "source": "https://yesterweb.org/no-to-web3/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "buttons.gif",
+      "name": "buttons",
+      "source": "https://femtanyl03.neocities.org/token/prison",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "bvwoebutton.gif",
+      "name": "bvwoebutton",
+      "source": "https://femtanyl03.neocities.org/token/prison",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "candybarsnowbutton.gif",
+      "name": "candybarsnowbutton",
+      "source": "https://femtanyl03.neocities.org/token/prison",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "deletetiktokbutton.gif",
+      "name": "deletetiktokbutton",
+      "source": "https://femtanyl03.neocities.org/token/prison",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "ditchsocialmedianowbutton.gif",
+      "name": "ditchsocialmedianowbutton",
+      "source": "https://femtanyl03.neocities.org/token/prison",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "emailmebutton.gif",
+      "name": "emailmebutton",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 100,
+      "height": 32
+    },
+    {
+      "file": "eyes.gif",
+      "name": "eyes",
+      "source": "https://femtanyl03.neocities.org/token/prison",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "femtanyl03button.gif",
+      "name": "femtanyl03button",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "freespeechforeverbutton.gif",
+      "name": "freespeechforeverbutton",
+      "source": "https://femtanyl03.neocities.org/token/prison",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "hostedbyneocitiesbutton.gif",
+      "name": "hostedbyneocitiesbutton",
+      "source": "https://femtanyl03.neocities.org/token/prison",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "irtgublinkie.gif",
+      "name": "irtgublinkie",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 150,
+      "height": 20
+    },
+    {
+      "file": "llblinkie.gif",
+      "name": "llblinkie",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 150,
+      "height": 20
+    },
+    {
+      "file": "mmpizzablinkie.gif",
+      "name": "mmpizzablinkie",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 150,
+      "height": 20
+    },
+    {
+      "file": "neocities4lifebutton.png",
+      "name": "neocities4lifebutton",
+      "source": "https://femtanyl03.neocities.org/token/prison",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "stamp_celeste.gif",
+      "name": "stamp_celeste",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 99,
+      "height": 56
+    },
+    {
+      "file": "stamp_ocean.gif",
+      "name": "stamp_ocean",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 99,
+      "height": 56
+    },
+    {
+      "file": "stamp_oldweb.png",
+      "name": "stamp_oldweb",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 99,
+      "height": 55
+    },
+    {
+      "file": "stamp_xp.png",
+      "name": "stamp_xp",
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 99,
+      "height": 56
+    },
+    {
+      "file": "y2k.gif",
+      "name": "y2k",
+      "source": "https://cyber.dabamos.de/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 50
+    },
+    {
+      "file": "youre-a-star.gif",
+      "name": "youre-a-star",
+      "source": "https://femtanyl03.neocities.org/token/prison",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "kitten.png",
+      "name": "kitten",
+      "source": "https://kitten.ac/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "runet"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "anybrowser.gif",
+      "name": "anybrowser",
+      "source": "https://kitten.ac/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "inteko.gif",
+      "name": "inteko",
+      "source": "https://boylifein.eu/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "defend-ukraine.png",
+      "name": "defend-ukraine",
+      "source": "https://senko.dev/banners/defend-ukraine.png",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "half-life.gif",
+      "name": "half-life",
+      "source": "https://senko.dev/",
+      "annotation": "",
+      "target": "https://half-life.com/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "telegram.gif",
+      "name": "telegram",
+      "source": "https://senko.dev/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "bridge",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": null,
+      "id": "59e5fe8aadf5487eb916f3cb6eae5530",
+      "name": "akarpov",
+      "source": "https://about.akarpov.ru/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "neighbourhood",
+      "width": null,
+      "height": null
+    },
+    {
+      "file": "corru.gif",
+      "name": "corru",
+      "source": "https://robophobia.org/links/buttons",
+      "annotation": "",
+      "target": "http://corru.observer/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "jeith.gif",
+      "name": "jeith",
+      "source": "https://robophobia.org/links/buttons",
+      "annotation": "",
+      "target": "https://jeith.com/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "pbthevoidbutton.gif",
+      "name": "pbthevoidbutton",
+      "source": "https://femtanyl03.neocities.org/token/prison",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "Screenshot 2026-12-17 at 20.46.30.png",
+      "name": "Screenshot 2026-12-17 at 20.46.30",
+      "source": "https://thehtml.review/05/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 1356,
+      "height": 274
+    },
+    {
+      "file": "clickhere.png",
+      "name": "clickhere",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 476,
+      "height": 56
+    },
+    {
+      "file": "g-worldisa.png",
+      "name": "g-worldisa",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 239,
+      "height": 62
+    },
+    {
+      "file": "house (1).gif",
+      "name": "house (1)",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 250,
+      "height": 283
+    },
+    {
+      "file": "house.gif",
+      "name": "house",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 250,
+      "height": 283
+    },
+    {
+      "file": "maplemain (1).png",
+      "name": "maplemain (1)",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 483,
+      "height": 893
+    },
+    {
+      "file": "monsters s2 (1).png",
+      "name": "monsters s2 (1)",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 37,
+      "height": 30
+    },
+    {
+      "file": "maplemain.png",
+      "name": "maplemain",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 483,
+      "height": 893
+    },
+    {
+      "file": "nohome.gif",
+      "name": "nohome",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 200,
+      "height": 40
+    },
+    {
+      "file": "nekoscape.gif",
+      "name": "nekoscape",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "web-design.gif",
+      "name": "web-design",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "wtf.gif",
+      "name": "wtf",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "plants.png",
+      "name": "plants",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "smallweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 87,
+      "height": 51
+    },
+    {
+      "file": "mademac.gif",
+      "name": "mademac",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "Dragon Haku Stamp.gif",
+      "name": "Dragon Haku Stamp",
+      "source": "https://thesoupsite.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "smallweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 99,
+      "height": 56
+    },
+    {
+      "file": "banner8831.gif",
+      "name": "banner8831",
+      "source": "https://puccisworld.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "catstuff.gif",
+      "name": "catstuff",
+      "source": "https://user.xmission.com/~emailbox/catstuff.htm",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "web1",
+        "smallweb"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 140,
+      "height": 40
+    },
+    {
+      "file": "warp-3.gif",
+      "name": "warp-3",
+      "source": "https://mooncandy.toys/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "smallweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 19,
+      "height": 22
+    },
+    {
+      "file": "nukoFamilyHappy.gif",
+      "name": "nukoFamilyHappy",
+      "source": "https://nukochannel.neocities.org/banners",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "smallweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 50,
+      "height": 20
+    },
+    {
+      "file": "fontba30.gif",
+      "name": "fontba30",
+      "source": "https://makipooh.chu.jp/apupu/links.html",
+      "annotation": "",
+      "target": "http://www8.plala.or.jp/p_dolce/",
+      "tags": [
+        "smallweb"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 30,
+      "height": 30
+    },
+    {
+      "file": "slimy.png",
+      "name": "slimy",
+      "source": "https://pixelsafari.neocities.org/links/",
+      "annotation": "",
+      "target": "https://slimysomething.neocities.org/grave/",
+      "tags": [
+        "web1",
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "testerone.gif",
+      "name": "testerone",
+      "source": "https://pixelsafari.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "pbimagination.gif",
+      "name": "pbimagination",
+      "source": "https://pixelsafari.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "ncrainforest.gif",
+      "name": "ncrainforest",
+      "source": "https://pixelsafari.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "bridge",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "grandma-core.webp",
+      "name": "grandma-core",
+      "source": "https://lostsozai.tumblr.com/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "web2",
+        "smallweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 150,
+      "height": 20
+    },
+    {
+      "file": "99gif.png",
+      "name": "99gif",
+      "source": "https://99gifshop.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "doqmeat-3.png",
+      "name": "doqmeat-3",
+      "source": "https://doqmeat.com/sites/",
+      "annotation": "Классная каваи-коллекция. Удобный hover-эффект на кнопки, а также кнопка рандомного перехода по коллекции.",
+      "target": "https://doqmeat.com/sites/",
+      "tags": [
+        "smallweb"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "momg.gif",
+      "name": "momg",
+      "source": "https://doqmeat.com/sites/",
+      "annotation": "",
+      "target": "https://momg.neocities.org/",
+      "tags": [
+        "yesterweb",
+        "smallweb"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "tokeisou.client.jp.jpg",
+      "name": "tokeisou.client.jp",
+      "source": "https://doqmeat.com/sites/",
+      "annotation": "",
+      "target": "http://tokeisou.client.jp/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 200,
+      "height": 40
+    },
+    {
+      "file": "www-1991.png",
+      "name": "www-1991",
+      "source": "https://afellowu.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 97,
+      "height": 31
+    },
+    {
+      "file": "tumblr.jpg",
+      "name": "tumblr",
+      "source": "https://afellowu.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "web2",
+        "smallweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "hosted_on_neocities.gif",
+      "name": "hosted_on_neocities",
+      "source": "https://afellowu.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "button_v2.gif",
+      "name": "button_v2",
+      "source": "https://pray-xdd.ru/#landing",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "smallweb",
+        "runet"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "btt.gif",
+      "name": "btt",
+      "source": "https://dionisiu-brovka.matafata.xyz/contacts/",
+      "annotation": "",
+      "target": "https://solignomiki.github.io/",
+      "tags": [
+        "yesterweb",
+        "smallweb",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "matafata-button.gif",
+      "name": "matafata-button",
+      "source": "https://dionisiu-brovka.matafata.xyz/contacts/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "smallweb",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "nogluck.gif",
+      "name": "nogluck",
+      "source": "https://zaraz7.narod.ws/cgi-bin/cms/buttons",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "stamponfiree.gif",
+      "name": "stamponfiree",
+      "source": "https://zaraz7.neocities.org/en/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 105,
+      "height": 62
+    },
+    {
+      "file": "button.gif",
+      "name": "button",
+      "source": "https://erinweekspoetry.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "steam.gif",
+      "name": "steam",
+      "source": "https://phenomenally-irrational.neocities.org/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "smallweb"
+      ],
+      "year": null,
+      "status": "bridge",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "18.gif",
+      "name": "18",
+      "source": "https://web.archive.org/web/20030618193400/http://www.toast.narod.ru/img/obmen.htm",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030604121549/http://www.alexgruzdev.narod.ru",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "nazw1.jpg",
+      "name": "nazw1",
+      "source": "https://web.archive.org/web/20031207104731/http://husky.narod.ru/1.html",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 958,
+      "height": 170
+    },
+    {
+      "file": "btn-dark.gif",
+      "name": "btn-dark",
+      "source": "https://zaraz7.narod.ws/cgi-bin/cms/about",
+      "annotation": "",
+      "target": "https://zaraz7.narod.ws/",
+      "tags": [
+        "smallweb",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "elpis.png",
+      "name": "elpis",
+      "source": "https://elpis.ws/cgi-bin/cms/zine_jan_26",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 490,
+      "height": 127
+    },
+    {
+      "file": "rcwr-button.gif",
+      "name": "rcwr-button",
+      "source": "https://dionisiubrovka.github.io/russian-creators-webring/",
+      "annotation": "",
+      "target": "https://dionisiubrovka.github.io/russian-creators-webring/",
+      "tags": [
+        "yesterweb",
+        "smallweb",
+        "runet"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "shende170.gif",
+      "name": "shende170",
+      "source": "https://web.archive.org/web/20031205044253/http://www.echo.msk.ru/index.html",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20031205044253/http://www.echo.msk.ru/headings/plsyrok",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 170,
+      "height": 80
+    },
+    {
+      "file": "lomography.png",
+      "name": "lomography",
+      "source": "https://www.lomography.com/search/photos/16430947?order=relevance&query=lomo+logo",
+      "annotation": "",
+      "target": "https://www.lomography.com/homes/kirilgorin",
+      "tags": [
+        "smallweb",
+        "mynet"
+      ],
+      "year": null,
+      "status": "bridge",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "flashkeno.gif",
+      "name": "flashkeno",
+      "source": "http://flashkeno.mooo.com/",
+      "annotation": "",
+      "target": "http://flashkeno.mooo.com/",
+      "tags": [
+        "smallweb",
+        "runet"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "bannerimg.gif",
+      "name": "bannerimg",
+      "source": "https://web.archive.org/web/20040103152508/http://cat-gallery.narod.ru/links/banner.html",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "award.gif",
+      "name": "award",
+      "source": "https://web.archive.org/web/20031205024325/http://kennel.narod.ru/index_rus.htm",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20031011083937/http://kennel.narod.ru/award_site.htm",
+      "tags": [
+        "web1"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 136,
+      "height": 61
+    },
+    {
+      "file": "dmb_p-3.jpg",
+      "name": "dmb_p-3",
+      "source": "https://web.archive.org/web/20031205014043/http://www.voyage.narod.ru/links/links--.html",
+      "annotation": "",
+      "target": "",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 274,
+      "height": 320
+    },
+    {
+      "file": "literpage.narod.ru.gif",
+      "name": "literpage.narod.ru",
+      "source": "https://web.archive.org/web/20031213231550/http://literpage.narod.ru/map.htm",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20031213235206/http://literpage.narod.ru/ssylki.htm",
+      "tags": [],
+      "year": null,
+      "status": "1footer",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "uzel.gif",
+      "name": "uzel",
+      "source": "https://web.archive.org/web/20031202023228/http://rulers.narod.ru/links.htm",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20031202023228/http://www.voyage.narod.ru/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "gumilevica.jpg",
+      "name": "gumilevica",
+      "source": "https://web.archive.org/web/20031202023228/http://rulers.narod.ru/links.htm",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20031202023228/http://kulichki.rambler.ru/~gumilev/index.html",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "knop-1.gif",
+      "name": "knop-1",
+      "source": "https://web.archive.org/web/20031202205903/http://www.literpage.narod.ru/kat.htm",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20031202205903/http://links.buduar.com/",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "120x120.gif",
+      "name": "120x120",
+      "source": "https://web.archive.org/web/20031213231550/http://literpage.narod.ru/map.htm",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "file": "ban.gif",
+      "name": "ban",
+      "source": "https://web.archive.org/web/20031226223153/http://www.literpage.narod.ru/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 468,
+      "height": 60
+    },
+    {
+      "file": "dogruns.gif",
+      "name": "dogruns",
+      "source": "https://web.archive.org/web/20031223105303/http://www.kennel.narod.ru/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "web1"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 397,
+      "height": 35
+    },
+    {
+      "file": "email-3d.gif",
+      "name": "email-3d",
+      "source": "https://web.archive.org/web/20031223105303/http://www.kennel.narod.ru/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "web1"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 100,
+      "height": 62
+    },
+    {
+      "file": "animlogo.gif",
+      "name": "animlogo",
+      "source": "https://web.archive.org/web/20031223105303/http://www.kennel.narod.ru/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20031205035938/http://kennel.narod.ru/picture_a1.htm",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 320,
+      "height": 50
+    },
+    {
+      "file": "dotswani.gif",
+      "name": "dotswani",
+      "source": "https://web.archive.org/web/20021221125757im_/http://agape-biblia.narod.ru/img/dotswani.gif",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 298,
+      "height": 16
+    },
+    {
+      "file": "zoo-butterfly.gif",
+      "name": "zoo-butterfly",
+      "source": "https://web.archive.org/web/20030606023920/http://zoomax.ru/pleasant.shtml",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030606023920/http://www.zoomax.ru/",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "lib881.gif",
+      "name": "lib881",
+      "source": "https://web.archive.org/web/20030611123202/http://tatar-history.narod.ru/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030611123202/http://allbest.ru/libraries.htm",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "bannersm.gif",
+      "name": "bannersm",
+      "source": "https://web.archive.org/web/20030611123202/http://tatar-history.narod.ru/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030611123202/http://ostbataillon.fromru.com/index.htm",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "logoClaire.gif",
+      "name": "logoClaire",
+      "source": "https://web.archive.org/web/20030713121431/http://movies.narod.ru/other.html",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030713121431/http://www.claireforlani.ru/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "slavnas.gif",
+      "name": "slavnas",
+      "source": "https://web.archive.org/web/20030713121431/http://movies.narod.ru/other.html",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030713121431/http://slavnas.narod.ru/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 468,
+      "height": 60
+    },
+    {
+      "file": "ani88x31.gif",
+      "name": "ani88x31",
+      "source": "https://web.archive.org/web/20030713121431/http://movies.narod.ru/other.html",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030713121431/http://www.movie-critic.narod.ru/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "chat.gif",
+      "name": "chat",
+      "source": "https://web.archive.org/web/20030623053546/http://igu.narod.ru/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030604093532/http://narod.yandex.ru/chat/chat_enter.xhtml?mychat_id=340024",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 213,
+      "height": 24
+    },
+    {
+      "file": "chr-online.gif",
+      "name": "chr-online",
+      "source": "https://web.archive.org/web/20030604102308/http://agape-biblia.narod.ru/index_E.html",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030604102308/http://conline.net/s/?id=7604",
+      "tags": [
+        "web1"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "ARbanner.gif",
+      "name": "ARbanner",
+      "source": "https://web.archive.org/web/20030604102308/http://agape-biblia.narod.ru/index_E.html",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030604102308/http://agape-biblia.narod.ru/AgrehInd.htm",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 468,
+      "height": 60
+    },
+    {
+      "file": "knittingBanner.jpg",
+      "name": "knittingBanner",
+      "source": "https://web.archive.org/web/20020215222832/http://www.yarn.ru/link.htm",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20020215222832/http://knitting.east.ru/",
+      "tags": [
+        "web1"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "woman-online.gif",
+      "name": "woman-online",
+      "source": "https://web.archive.org/web/20020806135907/http://yarn.ru/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20020806135907/http://wwwomen.ru/php/wg.php?agent=30-1274",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "adv1.gif",
+      "name": "adv1",
+      "source": "https://web.archive.org/web/20040615065943/http://www.bb.ru/members.phtml",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20040615065943/http://www.bb.ru/contacts.phtml?what=2",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 192,
+      "height": 246
+    },
+    {
+      "file": "cycounter-600.gif",
+      "name": "cycounter-600",
+      "source": "https://web.archive.org/web/20030603223124/http://www.uuu.ru/about.php3",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030603223124/http://www.yandex.ru/cy?base=0&host=uuu.ru",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "uuu.ru.gif",
+      "name": "uuu.ru",
+      "source": "https://web.archive.org/web/20030523094749/http://uuu.ru/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030523094749/http://www.uuu.ru/",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 129,
+      "height": 49
+    },
+    {
+      "file": "chic.jpg",
+      "name": "chic",
+      "source": "https://web.archive.org/web/20040202025430/http://www.chewing-gum.net/index-rus.html",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20040202025430/http://www.chewing-gum.net/menu.html",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 201,
+      "height": 70
+    },
+    {
+      "file": "cycounter-30.gif",
+      "name": "cycounter-30",
+      "source": "https://web.archive.org/web/20030611215938/http://www.vorotniki.narod.ru/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030611215938/http://www.yandex.ru/cy?base=0&host=www.vorotniki.narod.ru",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "IrinaM.gif",
+      "name": "IrinaM",
+      "source": "https://web.archive.org/web/20030611215938/http://www.vorotniki.narod.ru/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030611215938/http://www.vorotniki.narod.ru/",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "symbolist-banner.jpg",
+      "name": "symbolist-banner",
+      "source": "https://web.archive.org/web/20030724125025/http://sbn.symbolist.ru/about.html",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030724125025/http://sbn.symbolist.ru/index.html#page",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 236,
+      "height": 14
+    },
+    {
+      "file": "cycounter-2000.gif",
+      "name": "cycounter-2000",
+      "source": "https://web.archive.org/web/20030526105743/http://ava.ru/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030604061630/http://www.yandex.ru/cy?base=0&host=ava.ru",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "vysotsky.km.ru.gif",
+      "name": "vysotsky.km.ru",
+      "source": "https://web.archive.org/web/20171101194747/http://www.kulichki.com/vv/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20171101194747/http://vysotsky.km.ru/",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "cycounter.gif",
+      "name": "cycounter",
+      "source": "https://web.archive.org/web/20030803111720/http://www.popsa.info/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030803111720/http://www.yandex.ru/cy?base=0&host=popsa.narod.ru",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "b_kon.gif",
+      "name": "b_kon",
+      "source": "https://web.archive.org/web/20030324213241/http://musiccounter.ru:80/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030324213241/http://www.konkurs.ru/",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 40
+    },
+    {
+      "file": "hit.gif",
+      "name": "hit",
+      "source": "https://web.archive.org/web/20030324213241/http://musiccounter.ru:80/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20030324213241/http://musiccounter.ru/",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 40
+    },
+    {
+      "file": "cthc.png",
+      "name": "cthc",
+      "source": "https://www.contemporary-home-computing.org/idioms/about",
+      "annotation": "",
+      "target": "https://www.contemporary-home-computing.org/",
+      "tags": [
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 418,
+      "height": 61
+    },
+    {
+      "file": "zavist.gif",
+      "name": "zavist",
+      "source": "https://art.teleportacia.org/office/banner/",
+      "annotation": "",
+      "target": "",
+      "tags": [
+        "yesterweb",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 468,
+      "height": 60
+    },
+    {
+      "file": "utkin.gif",
+      "name": "utkin",
+      "source": "https://art.teleportacia.org/",
+      "annotation": "",
+      "target": "https://art.teleportacia.org/office/banner/",
+      "tags": [
+        "web1",
+        "yesterweb"
+      ],
+      "year": null,
+      "status": "neighbourhood",
+      "width": 140,
+      "height": 20
+    },
+    {
+      "file": "Button misc retro futurism.jpg",
+      "name": "Button misc retro futurism",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "b8.gif",
+      "name": "b8",
+      "width": 99,
+      "height": 56,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "banner-88x31-rambler-gray2.gif",
+      "name": "banner-88x31-rambler-gray2",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "bookmark.gif",
+      "name": "bookmark",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "copyright.gif",
+      "name": "copyright",
+      "width": 101,
+      "height": 20,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "animal-world.gif",
+      "name": "animal-world",
+      "source": "https://web.archive.org/web/20031223105303/http://www.kennel.narod.ru/",
+      "annotation": "",
+      "target": "https://web.archive.org/web/20031223105303/http://asgard.hypermart.net/cgi-bin/lspro/gat.cgi?click=979075413",
+      "tags": [
+        "web1",
+        "runet"
+      ],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "joe.brainstormer.png",
+      "name": "joe.brainstormer",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "k-2v5.gif",
+      "name": "k-2v5",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "m1.gif",
+      "name": "m1",
+      "width": 283,
+      "height": 16,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "neocities-bimbo.gif",
+      "name": "neocities-bimbo",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "new-lambda.gif",
+      "name": "new-lambda",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "national-geographic.gif",
+      "name": "national-geographic",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "pipka.gif",
+      "name": "pipka",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "rss-list.png",
+      "name": "rss-list",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "vash-dom.ru.gif",
+      "name": "vash-dom.ru",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "ru.wikipedia.org.gif",
+      "name": "ru.wikipedia.org",
+      "source": "",
+      "annotation": "",
+      "target": "https://donate.wikimedia.org/w/index.php?title=Special:LandingPage&country=NL&uselang=ru&wmf_medium=spontaneous&wmf_source=fr-redir&wmf_campaign=spontaneous",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "yandex.gif",
+      "name": "yandex",
+      "source": "",
+      "annotation": "",
+      "target": "http://web.archive.org/web/20030524115851/http://www.yandex.ru/",
+      "tags": [],
+      "year": null,
+      "status": "collectible",
+      "width": 88,
+      "height": 31
+    },
+    {
+      "file": "znai-kak.gif",
+      "name": "znai-kak",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "zxbyte.gif",
+      "name": "zxbyte",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "",
+      "status": "collectible"
+    },
+    {
+      "file": "larisa's-army.gif",
+      "name": "larisa's-army",
+      "source": "",
+      "annotation": "",
+      "target": "https://www.youtube.com/watch?v=qvRGpv2MLAY",
+      "tags": [],
+      "year": null,
+      "status": "1footer",
+      "width": 220,
+      "height": 124
+    },
+    {
+      "file": "ai?!.png",
+      "name": "ai?!",
+      "width": 88,
+      "height": 31,
+      "tags": [],
+      "year": null,
+      "source": "",
+      "annotation": "",
+      "target": "https://metoda.neocities.org/media/sIfA%20Table%20and%20Figure%202026-12-24.svg",
+      "status": "1footer"
+    }
+  ]
+}

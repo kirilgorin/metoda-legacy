@@ -1,0 +1,193 @@
+@import "pages.css";
+
+@font-face {
+  font-family: Nunito-Variable;
+  src: url("../../dist/fonts/Nunito-Variable.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-display: swap;
+}
+.background-settings { align-items: center; }
+.background-colors { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; }
+:is(.bg-twin-peaks, .has-wallpaper) .background-colors { display: none; }
+.background-colors :is(.dot-label, .tile-label, .gingham-label) { display: none; }
+:is(.bg-ribo, .bg-x2, .bg-binarydark) .dot-label,
+.bg-shley-tree-1 .tile-label,
+.bg-gingham .gingham-label { display: inline; }
+fieldset { min-width: 0; }
+.wallpaper-settings { align-items: center; }
+.wallpaper-settings input { max-inline-size: 100%; min-inline-size: 0; }
+#wallpaper-status, #wallpaper-dither-status { flex-basis: 100%; overflow-wrap: anywhere; }
+#wallpaper-status:empty, #wallpaper-dither-status:empty { display: none; }
+.background-settings select, .wallpaper-settings select { max-inline-size: 100%; font: inherit; color: inherit; background: var(--canvas); }
+
+.thin-frame-settings { align-items: center; }
+.thin-frame-settings select { max-inline-size: 100%; font: inherit; color: inherit; background: var(--canvas); }
+.background-settings a, .thin-frame-settings a { color: inherit; }
+#thin-frame-status:empty { display: none; }
+.mat-width-settings { align-items: center; }
+.mat-width-settings input { inline-size: 4.5em; }
+.settings { padding: 1rem; display: grid; gap: .85rem; }
+.palette, fieldset, #wallpaper-processing:not([hidden]) { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; }
+#wallpaper-processing { flex-basis: 100%; }
+#wallpaper-reset[hidden] { display: none; }
+fieldset { margin: 0; padding: 0; border: 0; }
+legend { padding: 0; font-weight: 700; }
+.settings :is(h1, h2, h3) { margin: 0; }
+.settings h1 { font-size: 1.5rem; line-height: 1.25; }
+#settings-title { display: flex; align-items: center; gap: .3em; }
+.settings-title-icon {
+  flex: none;
+  inline-size: 2em;
+  block-size: 1.3em;
+  /* Align the nib optically with the crossbar of «Н». */
+  transform: translateY(-.14em);
+  background: var(--ink);
+  mask: url("./icons/applications-office.svg") center / contain no-repeat;
+}
+.settings h2 { font-size: 1.125rem; }
+.settings h3 { font-size: 1rem; margin-block-end: -.55rem; }
+label, button { cursor: pointer; }
+input, button { font: inherit; color: inherit; accent-color: var(--ink); }
+.palette input, button {
+  background: var(--canvas);
+  border: .0625rem solid var(--ink);
+  padding: .25em .65em;
+}
+.palette input { width: 6.4em; margin-left: .35em; }
+input[aria-invalid="true"] { border-style: dashed; text-decoration: underline wavy; }
+/* Both captions size the button even when one wraps on narrow screens. */
+button { justify-self: start; display: grid; align-items: center; }
+button span { grid-area: 1 / 1; }
+button[aria-pressed="false"] span:last-child,
+button[aria-pressed="true"] span:first-child { visibility: hidden; }
+button:not(:disabled):hover, button[aria-pressed="true"] { text-decoration: underline; }
+.wallpaper-settings :is(button, select):disabled { opacity: .55; cursor: default; }
+@media (max-width: 30rem) { .settings { padding: .65rem; } }
+
+/* Controls follow the same paper swatch in the texture-free preview. */
+html.no-masks .settings :is(select, button, input:not([type="radio"], [type="checkbox"])) {
+  background-color: var(--paper);
+}
+
+/* Keep the live tile behind the editor without allocating a page-high canvas. */
+#wallpaper-preview {
+  position: fixed;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+.no-masks #wallpaper-preview { display: none; }
+
+#export-settings[hidden], #export-form[hidden] { display: none; }
+#export-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem .65rem;
+}
+#export-name {
+  inline-size: 13em;
+  max-inline-size: 100%;
+  min-inline-size: 0;
+  background: var(--canvas);
+  border: .0625rem solid var(--ink);
+  padding: .25em .65em;
+}
+#export-form .export-note {
+  flex-basis: 100%;
+  margin: 0;
+}
+/* Paint Construction's stripes without stretching the diagonals to fit a slice. */
+button.construction-border {
+  --construction-width: .5em;
+  --construction-button-fill: var(--canvas);
+  border: var(--construction-width) solid transparent;
+  background:
+    linear-gradient(var(--construction-button-fill) 0 0) padding-box,
+    var(--construction-image) border-box;
+  box-shadow: inset 0 0 0 .0625rem black, 0 0 0 .0625rem black;
+}
+html.no-masks button.construction-border { --construction-button-fill: var(--paper); }
+@media (max-width: 30rem) {
+  button.construction-border { --construction-width: .25em; }
+}
+
+
+.setting-groups:not([hidden]) { display: grid; gap: .85rem; }
+
+/* Keep the uncut roll together at the foot of the page, not fixed to the viewport. */
+.editor-page { margin-block-end: 0; padding-block-end: 0; }
+.editor-layout {
+  overflow-anchor: none; /* The tear handler anchors the seam itself. */
+  min-block-size: calc(100dvh - 5vw - var(--page-margin) - var(--page-padding));
+  margin-block-end: 0;
+  display: flex;
+  flex-direction: column;
+}
+.editor-tape {
+  --tape-gutter: calc(var(--page-margin) + var(--page-padding));
+  margin-block-start: auto;
+}
+@supports (width: 1cqi) {
+  .editor-tape {
+    --tape-gutter: max(calc(var(--page-margin) + var(--page-padding)),
+      calc((100cqi - var(--layout-max-width)) / 2));
+  }
+}
+.editor-tape > .block-style { --receipt-bottom-cut: linear-gradient(black 0 0); }
+.editor-tape > .container {
+  --receipt-top-cut: linear-gradient(black 0 0);
+  --receipt-bottom-cut: linear-gradient(black 0 0);
+}
+
+.tape-seam {
+  --tear-target: 2.75rem;
+  --tear-offset: min(calc(var(--tear-target) + .25rem), var(--tape-gutter));
+  position: relative;
+  z-index: 1;
+  block-size: 0;
+}
+.tape-seam::before {
+  content: "";
+  position: absolute;
+  inset-inline: max(.25rem, calc(var(--tear-target) - var(--tear-offset) + .25rem));
+  border-block-start: .0625rem dashed var(--ink);
+  pointer-events: none;
+}
+.tear-tape-button {
+  position: absolute;
+  inset-block-start: 0;
+  transform: translateY(-50%);
+  inline-size: var(--tear-target);
+  block-size: var(--tear-target);
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.tear-tape-button[data-tear="left"] { inset-inline-start: calc(-1 * var(--tear-offset)); }
+.tear-tape-button[data-tear="right"] { inset-inline-end: calc(-1 * var(--tear-offset)); }
+.tear-tape-button span {
+  inline-size: 1.75rem;
+  block-size: 1rem;
+  background: var(--ink);
+  mask: url("./icons/go-rtl.svg") center / contain no-repeat;
+}
+.tear-tape-button[data-tear="left"] span { scale: -1 1; }
+.tear-tape-button:focus-visible { outline: .125rem solid var(--ink); outline-offset: -.2rem; }
+@media (hover: hover) {
+  .tape-seam:hover [data-tear="left"] span { translate: .125rem; }
+  .tape-seam:hover [data-tear="right"] span { translate: -.125rem; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .tear-tape-button span { transition: translate 140ms ease-out; }
+}
+
+#page-content { padding-inline: 1em; }
+#page-content .page-credit { margin: 0 0 1em; font-size: 1em; }
+
+@media (max-width: 30rem) {
+  #page-content { padding-inline: .65em; }
+}

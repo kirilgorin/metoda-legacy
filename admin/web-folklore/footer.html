@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Футер · metoda</title>
+  <link rel="stylesheet" href="../../dist/styles/style.css">
+  <style>
+    body { display: flex; flex-direction: column; min-height: 100dvh; }
+    main { flex: 1; padding: 1.5rem; }
+    h1 { font-family: Pecita, cursive; font-weight: normal; margin: 0 0 .4rem; }
+    .tools { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin-block: 1rem; }
+    button { font: inherit; color: inherit; background: var(--paper); border: .08rem solid; padding: .3rem .6rem; cursor: pointer; }
+    button:disabled { opacity: .5; cursor: default; }
+    .home-footer { overflow-x: auto; }
+    #stage { margin-inline: auto; overflow: hidden; }
+    #stage::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background-image: linear-gradient(to right, rgba(35,36,28,.25) 1px, transparent 1px), linear-gradient(to bottom, rgba(35,36,28,.25) 1px, transparent 1px);
+      background-size: 88px 31px;
+    }
+    .piece { position: absolute; touch-action: none; user-select: none; cursor: grab; outline: none; }
+    .piece img { display: block; width: 100%; height: auto; pointer-events: none; }
+    .piece.selected, .piece:focus-visible { outline: .12rem dashed #1e6fc0; z-index: 3; }
+    .piece .handle { display: none; position: absolute; right: 0; bottom: 0; width: .9rem; height: .9rem; border: .1rem solid white; background: #1e6fc0; cursor: nwse-resize; }
+    .piece.selected .handle { display: block; }
+    #feedback { min-height: 1.5em; }
+  </style>
+  <script defer src="footer.js?v=9"></script>
+</head>
+<body>
+  <main>
+    <a href="./?admin=1">← Collectibles</a>
+    <h1>Футер</h1>
+    <p>Перетаскивай картинки в полосе внизу: края примагничиваются к сетке и краям других картинок при перемещении и растягивании (Alt отключает примагничивание). Потяни угол или нажми − / + для изменения размера; 1:1 возвращает исходный размер.</p>
+    <div class="tools">
+      <span id="selection" aria-live="polite">Ничего не выбрано</span>
+      <button id="smaller" type="button" disabled aria-label="Уменьшить выбранное изображение">−</button>
+      <button id="larger" type="button" disabled aria-label="Увеличить выбранное изображение">+</button>
+      <button id="original" type="button" disabled aria-label="Исходный размер 1:1">1:1</button>
+      <button id="save" type="button" disabled>Сохранить в dist</button>
+      <a href="../../dist/" target="_blank" rel="noopener">Главная ↗</a>
+    </div>
+    <p id="feedback" role="status">Загрузка подборки 1footer…</p>
+  </main>
+  <footer class="home-footer" aria-label="Футер главной для раскладки">
+    <div class="footer-layout" id="stage"></div>
+  </footer>
+  <img class="site-lego" src="../../dist/media/under-construction-lego.png" alt="" width="1802" height="873">
+</body>
+</html>

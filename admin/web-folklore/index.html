@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Folklore Collectibles · Метода</title><link rel="stylesheet" href="style.css"><script defer src="catalog.js"></script></head>
+<body><main class="shell">
+<header class="mast"><div class="mast-bar"><a href="https://metoda.neocities.org/">метода ↗</a><div><a id="footer-editor" href="footer.html" hidden>Футер</a> <a id="mode" hidden></a></div></div>
+<div class="mast-title"><h1>Folklore Collectibles</h1><p>Моя коллекция веб-кнопок</p>
+<section class="neighbourhood" id="neighbourhood" aria-labelledby="neighbourhood-title" hidden>
+<h2 id="neighbourhood-title">Другие коллекции</h2>
+<ul id="neighbourhood-list" class="neighbourhood-list"></ul>
+<button id="add-collection" type="button" hidden>+ Добавить коллекцию</button>
+</section>
+</div></header>
+<form id="filters" class="filters" aria-label="Фильтры каталога">
+<label>Поиск <input id="query" type="search" placeholder="Название, источник, аннотация"></label>
+<label>Год <select id="year"><option value="">Все годы</option></select></label>
+<label id="status-filter" hidden>Статус <select id="status"><option value="">Все статусы</option></select></label>
+<div id="tag-filter" aria-label="Теги"></div>
+<button type="reset">Сбросить</button></form>
+<div class="results"><p id="count" role="status">Загрузка…</p><button id="add" type="button" hidden>+ Добавить баннер</button></div>
+<section id="grid" class="grid" aria-label="Веб-кнопки"></section>
+<noscript>Для просмотра каталога нужен JavaScript.</noscript>
+</main>
+<dialog id="editor" aria-labelledby="edit-title">
+<form id="entry"><h2 id="edit-title">Редактор баннера</h2>
+<label>Файл <select name="file" required></select></label>
+<label>Имя <input name="name" maxlength="160" required></label>
+<div id="edit-tags" role="group" aria-label="Теги"></div>
+<label>Статус <select name="status"><option value="collectible">Collectible</option><option value="neighbourhood">Neighbourhood</option><option value="bridge">Bridge</option><option value="1footer">1footer</option></select></label>
+<label>Год источника <input name="year" type="number" min="1000" max="9999"></label>
+<label>Источник <input name="source" maxlength="600"></label>
+<label>Аннотация <textarea name="annotation" rows="4" maxlength="4000"></textarea></label>
+<label>Отправляет на <input name="target" type="url" placeholder="https://" maxlength="1000"></label>
+<p id="feedback" role="status"></p><div class="actions"><button type="submit">Сохранить</button><button type="button" id="cancel">Отмена</button><button type="button" id="delete-entry" hidden>Удалить карточку</button></div>
+</form>
+</dialog>
+<dialog id="collection-picker" aria-labelledby="collection-picker-title">
+<form id="collection-entry">
+<h2 id="collection-picker-title">Добавить коллекцию</h2>
+<label>Веб-кнопка <select name="file" required></select></label>
+<p id="collection-feedback" role="status"></p>
+<div class="actions"><button type="submit">Добавить</button><button type="button" id="cancel-collection">Отмена</button></div>
+</form>
+</dialog></body></html>

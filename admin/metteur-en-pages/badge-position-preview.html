@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>metoda · примерка контейнера</title>
+<style>
+  html, body { margin: 0; overflow: hidden; }
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+  .bridge-map {
+    position: fixed; inset: 0; width: 100%; height: 100%;
+    pointer-events: none;
+  }
+  .bridge-map polygon { fill: rgb(0 137 210 / 25%); stroke: #006ca3; stroke-width: .125rem; }
+  .position-tools {
+    position: fixed; inset: .75rem auto auto .75rem;
+    display: flex; flex-wrap: wrap; align-items: center; gap: .5rem;
+    max-inline-size: calc(100% - 1.5rem); padding: .5rem;
+    background: #f7f2e9; color: #30251d; font: .875rem system-ui, sans-serif;
+  }
+  .position-tools button { font: inherit; }
+</style>
+<iframe title="Главная страница metoda" src="../../dist/"></iframe>
+<svg class="bridge-map" role="img" aria-label="Голубая зона удержания кнопки"><polygon/></svg>
+<div class="position-tools">
+  <button type="button" id="edit-position" aria-pressed="false">Двигать кнопку</button>
+  <button type="button" id="reset-position" hidden>Сбросить</button>
+  <output id="position-offset" hidden aria-live="polite"></output>
+</div>
+<script src="badge-position-preview.js" defer></script>
+</html>

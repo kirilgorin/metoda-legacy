@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мастерская · metoda</title>
+  <link rel="stylesheet" href="../dist/styles/pecita.css">
+  <style>
+    @font-face { font-family: Nunito; src: url("../dist/fonts/Nunito-Variable.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+    :root { color-scheme: light; background: #f7f2e9; color: #29302a; font-family: Nunito, sans-serif; }
+    body { margin: 0; padding: clamp(1rem, 5vw, 4rem); }
+    main { max-width: 62rem; margin-inline: auto; }
+    .top { display: flex; justify-content: space-between; gap: .75rem; align-items: baseline; flex-wrap: wrap; border-bottom: .125rem solid; padding-block-end: .75rem; }
+    h1 { font: 400 clamp(2.4rem, 8vw, 4.7rem)/1.1 Pecita, Nunito, sans-serif; margin: 1.4rem 0 .45rem; }
+    header p { margin-block: .5rem 1.6rem; }
+    ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .8rem; }
+    li { display: flex; }
+    .card { display: block; flex: 1; border: .125rem solid; padding: 1rem; text-decoration: none; }
+    .card h2 { font-size: 1.22rem; margin: 0 0 .4rem; text-decoration: underline; text-underline-offset: .15em; }
+    .card p { margin: 0; }
+    a { color: inherit; }
+    .card:hover { background: #29302a; color: #f7f2e9; }
+    a:focus-visible { outline: .15rem dashed; outline-offset: .2rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="top"><strong>metoda</strong><a href="../dist/">К локальному сайту ↗</a></div>
+    <header>
+      <h1>Мастерская</h1>
+      <p>Локальная админка. Сохранение и экспорт не публикуют изменения на Neocities.</p>
+    </header>
+    <nav aria-label="Редакторы">
+      <ul>
+        <li><a class="card" href="./text-branches/admin.html"><h2>Надписи на главной</h2><p>Размещение ветвей, масштаб и линии. Локальный черновик или экспорт JSON для сборки.</p></a></li>
+        <li><a class="card" href="./web-folklore/?admin=1"><h2>Folklore Collectibles</h2><p>Добавление и правка карточек, тегов и других коллекций. Сохранение в локальный каталог.</p></a></li>
+        <li><a class="card" href="./web-folklore/footer.html"><h2>Футер главной</h2><p>Расстановка и масштабирование картинок из 1footer. Сохранение статической композиции.</p></a></li>
+        <li><a class="card" href="./metteur-en-pages/"><h2>Metteur en pages</h2><p>Вёрстка, обои и рамки. Экспорт страницы и её ресурсов.</p></a></li>
+        <li><a class="card" href="./bayer-dither/sandbox.html"><h2>Песочница дизеринга</h2><p>Картинки сайта и свои файлы. Сравнение с оригиналом и экспорт PNG.</p></a></li>
+      </ul>
+    </nav>
+  </main>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Размещение ветвей — metoda</title>
+  <link rel="stylesheet" href="admin.css">
+  <script src="../../dist/scripts/branch-data.js" defer></script>
+  <script src="normalize-layout.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <main class="branch-editor">
+    <section class="editor-panel" aria-labelledby="editor-title">
+      <a class="back-link" href="../../dist/index.html">На сайт ↗</a>
+      <a class="back-link" href="../">← В мастерскую</a>
+      <p class="eyebrow">METODA · РЕДАКТОР</p>
+      <h1 id="editor-title">Размещение ветвей</h1>
+      <button id="nativePreviewToggle" type="button" aria-pressed="false">Как на сайте</button>
+      <button id="togglePanel" type="button" aria-expanded="true">Свернуть панель</button>
+      <label class="field-label" for="branchSelect">Ветвь</label>
+      <select id="branchSelect"></select>
+      <div class="mode-switch" aria-label="Режим редактора">
+        <button id="moveMode" type="button" aria-pressed="true">Переместить</button>
+        <button id="drawMode" type="button" aria-pressed="false">Перерисовать</button>
+      </div>
+      <label class="field-label" for="textScale">Размер текста <output id="scaleValue">100%</output></label>
+      <input id="textScale" type="range" min="0.7" max="1.7" step="0.05" value="1">
+      <p class="hint" id="modeHint">Перетащи надпись или линию на нужное место.</p>
+      <div class="actions">
+        <button id="undo" type="button">Исходная линия</button>
+        <button id="resetBranch" type="button">Сбросить ветвь</button>
+      </div>
+      <div class="actions">
+        <button id="save" type="button" class="primary">Сохранить в браузере</button>
+        <button id="download" type="button">Скачать JSON</button>
+      </div>
+      <p class="status" id="status" aria-live="polite">Перемещай ветви или перерисуй путь поверх стебля.</p>
+    </section>
+    <button id="showPanel" class="show-panel" type="button" hidden>Показать редактор</button>
+    <iframe id="nativePreview" title="Предпросмотр главной с текущими ветвями" tabindex="-1" inert hidden></iframe>
+    <svg id="placementCanvas" viewBox="0 0 100 80" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Подсолнухи и текстовые ветви. Выбранную ветвь можно перемещать или перерисовать.">
+      <defs id="pathDefinitions"></defs>
+      <g id="branchPreview"></g>
+    </svg>
+  </main>
+</body>
+</html>
